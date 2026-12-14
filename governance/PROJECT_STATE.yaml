@@ -10,9 +10,8 @@ project:
 north_star: Local Windows app/CPU/RAM/storage/input; remote physical GPU execution
   and remote-authoritative VRAM; normal WDDM adapter; WAN first-class; no per-game/launcher/injection
   foundation.
-selected_architecture: Hybrid WDDM/virtio-derived Windows frontend + semantic WAN
-  command/resource protocol + remote host renderer/vendor backend, with remote-authoritative
-  VRAM and legitimate Windows presentation proof gate.
+selected_architecture: Provisional recommendation only, pending explicit Owner choice;
+  own SpanGPU WDDM adapter with replaceable host backends and semantic WAN transport.
 current_phase: PHASE-000
 current_gate: GATE-000
 builderkit_acceptance_gate: GATE-BK-000

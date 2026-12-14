@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "role": "BUILDER",
+  "scope": "Local enumeration only. Windows Vulkan output restricted to device and driver fields. WSL stdin is enumerate_vulkan.py. No renderer or workload run.",
+  "results": [
+    {
+      "argv": [
+        "nvidia-smi.exe",
+        "--query-gpu=name,driver_version,pci.bus_id,memory.total",
+        "--format=csv"
+      ],
+      "exit": 0,
+      "output": "name, driver_version, pci.bus_id, memory.total [MiB]\r\nNVIDIA GeForce GTX 1080, 560.94, 00000000:01:00.0, 8192 MiB\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "vulkaninfo.exe",
+        "--summary"
+      ],
+      "exit": 0,
+      "output": "apiVersion         = 1.3.280\nvendorID           = 0x10de\ndeviceID           = 0x1b80\ndeviceType         = PHYSICAL_DEVICE_TYPE_DISCRETE_GPU\ndeviceName         = NVIDIA GeForce GTX 1080\ndriverInfo         = 560.94",
+      "stderr": "WARNING: [Loader Message] Code 0 : windows_read_data_files_in_registry: Registry lookup failed to get layer manifest files.\r\n"
+    },
+    {
+      "argv": [
+        "wsl.exe",
+        "-e",
+        "python3",
+        "-B",
+        "-"
+      ],
+      "exit": 0,
+      "output": "{\"os\": \"Ubuntu 24.04.5 LTS\", \"arch\": \"x86_64\", \"dxg\": true, \"render_nodes\": [], \"tools\": {\"vulkaninfo\": null, \"nvidia-smi\": \"/usr/lib/wsl/lib/nvidia-smi\", \"meson\": null, \"ninja\": null, \"gcc\": \"/usr/bin/gcc\"}, \"libraries\": {\"vulkan\": \"libvulkan.so.1\", \"dxgi\": null, \"d3d11\": null, \"virglrenderer\": null}}\nvkCreateInstance 0\nvkEnumeratePhysicalDevices 0 1\n{\"name\": \"llvmpipe (LLVM 20.1.2, 256 bits)\", \"deviceType\": 4, \"vendor\": 65541, \"device\": 0}\n",
+      "stderr": ""
+    }
+  ]
+}

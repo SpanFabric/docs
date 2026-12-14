@@ -12,7 +12,7 @@ SpanGPU needs an explicit project-wide decision for wddm client strategy.
 ## Evidence
 RF-001, RF-003, RF-013, RF-016, RF-017
 
-## Decision
+## Historical provisional recommendation (not Owner selection)
 Start from Triton/virtio-win WDDM code as a controlled fork and prove it can operate as a stable secondary render adapter outside its original VM-local assumptions.
 
 ## Consequences
@@ -51,3 +51,13 @@ OPTIONS:
 - Supersede via a new TD using researched/experimental evidence.
 
 EVIDENCE_REQUIRED: Linked gate evidence plus fresh BREAKER review.
+
+## Current provenance qualification — 2026-12-12
+
+PDF v0.4 section3a, AKT-009 and ERG-001/009 clarify that the own SpanGPU adapter
+is an assistant recommendation. No direct historical Owner frontend selection is
+established. Compare the three ownership/remoting options in
+[system architecture](../03-architecture/system-architecture.md) before selecting
+this recommendation. Stock-client and manufacturer-cooperation options remain open;
+WDDM is compatible with vendor drivers. This qualification changes no original
+requirement, invariant, phase or gate and grants no implementation acceptance.

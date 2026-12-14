@@ -1,5 +1,5 @@
 # WDDM Strategy
-Triton `viogpu3d` is a **controlled starting fork**, not an assertion that its VM-local design is already SpanGPU-correct. Reuse DDI/lifecycle/allocation/submission scaffolding where source-level review confirms compatibility. Replace or isolate assumptions about virtqueues, QEMU, local blob/shared memory and cheap completion.
+Triton `viogpu3d` is the **proposed controlled starting fork** for the own-adapter option (AKT-009, 2026-12-12), not an assertion that its VM-local design is already SpanGPU-correct. Reuse DDI/lifecycle/allocation/submission scaffolding where source-level review confirms compatibility. Replace or isolate assumptions about virtqueues, QEMU, local blob/shared memory and cheap completion.
 
 ## Mandatory WDDM proofs
 - adapter enumerates beside local GPU;

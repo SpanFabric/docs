@@ -1,0 +1,14 @@
+{
+  "head": "2e3264cca7309cc8c435b060672bdda79cc8c1a5",
+  "material": "30a9b993480f1a1a530d8a795ab7546d66e6fba2",
+  "digest": "24925919adad2de61471d50acef026e2a7383b7dbb4de159995edb3c6ed7a86b",
+  "findings_source": "spangpu-up003-fresh-breaker-20261022/REVIEW.md",
+  "disposition": "Preserved; existing findings are not reconciled or accepted by migration",
+  "legacy_ref": "refs/tags/legacy/docs/local/heads/product/up-003-virglrenderer-baseline",
+  "reapplied": false,
+  "findings_retained": [
+    "UP003-FB-001 GOVERNANCE_LIFECYCLE_GAP",
+    "source inventory omitted two symlinks"
+  ],
+  "review_report_sha256": "86f0b80e51d210c3f2602c4237760fccecd0ead451806f5375fd2747f1046e40"
+}

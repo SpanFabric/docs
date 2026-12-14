@@ -1,7 +1,9 @@
 # Windows Client
-## Components
+## Components proposed for the semantic adapter
+
+AKT-005/009, 2026-12-12. These describe the candidate design. No Windows driver or service execution is evidenced.
 1. **WDDM KMD:** adapter/device/allocation/submission/fence/device-loss integration. It contains no general WAN protocol stack.
-2. **API UMD/ICDs:** D3D11 first from Triton/Mesa; later Vulkan via Venus-derived logic, OpenGL via Mesa strategy, legacy/D3D12 by gated tracks.
+2. **API UMD/ICDs:** D3D11 first from Triton/Mesa; later Vulkan via Venus-derived logic, OpenGL via Mesa where technically feasible, legacy/D3D12 by gated tracks.
 3. **SpanGPU client service:** authenticated session, transport, batching, resource transfer/cache, telemetry, recovery orchestration.
 4. **Local shadow/resource manager:** object identities, staged CPU-visible data, dirty ranges and cache inventory; non-authoritative for remote VRAM.
 5. **Presentation client path:** PROOF_REQUIRED under TD-012/GATE-006.

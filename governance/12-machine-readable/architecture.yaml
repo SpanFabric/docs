@@ -1,7 +1,6 @@
 schema_version: '1.0'
-selected_architecture: Hybrid WDDM/virtio-derived Windows frontend + semantic WAN
-  command/resource protocol + remote host renderer/vendor backend, with remote-authoritative
-  VRAM and legitimate Windows presentation proof gate.
+selected_architecture: Provisional recommendation only, pending explicit Owner choice;
+  own SpanGPU WDDM adapter with replaceable host backends and semantic WAN transport.
 invariants:
 - id: INV-001
   title: Unmodified applications
