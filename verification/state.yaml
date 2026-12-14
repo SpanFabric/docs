@@ -3,12 +3,12 @@
   "bridge_version": "manual-verification-bridge-v1",
   "repository": "docs",
   "authority_mode": "MANUAL_AUTHORITY",
-  "status": "INDEPENDENT_REVIEW_PENDING",
-  "previous_status": "BUILDING",
+  "status": "READY_FOR_OWNER_ACCEPTANCE",
+  "previous_status": "INDEPENDENT_REVIEW_PENDING",
   "transition": {
-    "from": "BUILDING",
-    "to": "INDEPENDENT_REVIEW_PENDING",
-    "authority": "BUILDER"
+    "from": "INDEPENDENT_REVIEW_PENDING",
+    "to": "READY_FOR_OWNER_ACCEPTANCE",
+    "authority": "FRESH_BREAKER"
   },
   "risk": {
     "class": "R3",
@@ -428,6 +428,20 @@
       "verdict": "BUILDER_GREEN",
       "active": true,
       "report_path": "verification/reports/product-integration-20261214/BUILDER.json"
+    },
+    {
+      "id": "FB-PRODUCT-INTEGRATION-20261214-DOCS",
+      "type": "BREAKER_REPORT",
+      "producer": "FRESH_BREAKER",
+      "role": "FRESH_BREAKER",
+      "authority": "MANUAL_AUTHORITY",
+      "commit_sha": "7fec907c2e6e1e89329f2d8c5476d395f4930924",
+      "review_subject_digest": "8bb18832b1b3d0c0c95d00212865ea77eb9b8f5cd247ab9b99939c4837d38fbb",
+      "created_at": "2026-12-14T12:04:19.086119+00:00",
+      "active": true,
+      "verdict": "READY_FOR_OWNER_ACCEPTANCE",
+      "report_path": "verification/reports/product-integration-20261214/independent/BREAKER.json",
+      "report_sha256": "b6abd3f00b50e88c8803dc70684c2fd45a7d00264d19c6f961d4faebe8443b81"
     }
   ],
   "remediation_inputs": [
