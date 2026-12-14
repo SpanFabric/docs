@@ -1,0 +1,3860 @@
+{
+  "platform": {
+    "main": "73cead8449dd803a3f911435c53a05c004848c65",
+    "tree": "18d1349db4bcc201aebacf5aefeda02ff41cf40c",
+    "origin": "https://github.com/SpanFabric/platform.git",
+    "branches": [
+      {
+        "name": "codex/archive-activation-7cb688a",
+        "head": "9885c7f18c2596d9030c34cb0b24318170afeaf0",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 5,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/archive-activation-94f42b7",
+        "head": "15d7983ee962c1ed529fe26455396a147d376cd4",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 4,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/bootstrap-verification-bridge",
+        "head": "455d454a87655258ae31fe433f00d2438fd9d4ad",
+        "local": true,
+        "remote": true,
+        "base": "455d454a87655258ae31fe433f00d2438fd9d4ad",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37215526443/job/111475383269"
+          ],
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37215530398/job/111475372660"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37215530398/job/111475139871"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37215530389/job/111475139811"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37215526443/job/111475128261"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/required-evidence-completion-2397fcc",
+        "head": "ba363d3024c08904914923273d5491f1462c8b58",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/required-evidence-completion-27b35d",
+        "head": "651297270595833ba92d28a6a01ae6dbbc39950c",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/required-evidence-completion-36e4fe3",
+        "head": "1c58f10b7e394bc2d6f26de4715bbc19280f05be",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/required-evidence-completion-ba1a480",
+        "head": "c7832c1d3ab189daf5419965c178e6d2aedc5558",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/required-evidence-completion-cefb3b",
+        "head": "2099ea9f0cb5f8580275c699ade91bfd52ae8efc",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "codex/verification-archive-repair-20261020",
+        "head": "ca1ec94b575681da86acca4aa5b2206045738816",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "platform"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "359b459730daa65def13e1f76c12be16591db1c4",
+        "local": false,
+        "remote": true,
+        "base": "359b459730daa65def13e1f76c12be16591db1c4",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40286363252/job/121453093732"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40286363366/job/121450859218"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40286363252/job/121450858398"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "0182376898b479e741be6030bad70a085cd9cce0",
+        "local": true,
+        "remote": false,
+        "base": "0182376898b479e741be6030bad70a085cd9cce0",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "fix/shared-fb-001-20261022",
+        "head": "153d8a3db6274f29dc8550f4ae01a42e0c9a7597",
+        "local": true,
+        "remote": false,
+        "base": "153d8a3db6274f29dc8550f4ae01a42e0c9a7597",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "12fb4b2d07cd813beb51b7da061841bcae293790",
+        "local": true,
+        "remote": false,
+        "base": "12fb4b2d07cd813beb51b7da061841bcae293790",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "e2fa82bc9841d604e94308c00b3c37d9636ff54b",
+        "local": false,
+        "remote": true,
+        "base": "e2fa82bc9841d604e94308c00b3c37d9636ff54b",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/39788916832/job/119861879488"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/39788916816/job/119859382878"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/39788916832/job/119859382129"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "main",
+        "head": "73cead8449dd803a3f911435c53a05c004848c65",
+        "local": false,
+        "remote": true,
+        "base": "73cead8449dd803a3f911435c53a05c004848c65",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40291981580/job/121471258318"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40291981580/job/121468945614"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40291981346/job/121468944965"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "main",
+        "head": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "8cfab5afb3ab1d2e72eb35a96f6cac02971cb8b7",
+        "local": true,
+        "remote": false,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".gitignore",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          ".steward/kit-client.json",
+          ".steward/kit-local-policy.json",
+          ".steward/kit-lock.yaml",
+          ".steward/kit.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "platform"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "62a6c5f0f08627b7ce631aa0baa5991dcb8741b5",
+        "local": false,
+        "remote": true,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37232955027/job/111526596985"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37232955027/job/111526332202"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/37232954995/job/111526332166"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/platform/actions/runs/37232925812/job/111526286266"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/platform/actions/runs/37232925812/job/111526246999"
+          ]
+        ],
+        "pr": [
+          2
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "platform"
+      },
+      {
+        "name": "verification/persist-merge-state-20261016",
+        "head": "911124ec5802006bdb18809e252dbd889ac3f06b",
+        "local": true,
+        "remote": true,
+        "base": "eea87c9f1b2c27d568e5c32571503feba84cfac6",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261016.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/38892970711/job/116947185785"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/platform/actions/runs/38892966063/job/116946742465"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/38892970711/job/116946668382"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/38892970676/job/116946668224"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/platform/actions/runs/38892966063/job/116946652814"
+          ]
+        ],
+        "pr": [
+          3
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "platform"
+      },
+      {
+        "name": "verification/post-merge-missing-parent-20261026",
+        "head": "c495104961d54d55b21c748ee60acd605e458bf3",
+        "local": true,
+        "remote": true,
+        "base": "c495104961d54d55b21c748ee60acd605e458bf3",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40290046334/job/121464343389"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40290046334/job/121462697091"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/platform/actions/runs/40290046302/job/121462696697"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "platform"
+      }
+    ],
+    "open_prs": [
+      {
+        "number": 3,
+        "head": "verification/persist-merge-state-20261016",
+        "sha": "911124ec5802006bdb18809e252dbd889ac3f06b",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "eea87c9f1b2c27d568e5c32571503feba84cfac6"
+      },
+      {
+        "number": 2,
+        "head": "verification/persist-merge-state-20261004",
+        "sha": "62a6c5f0f08627b7ce631aa0baa5991dcb8741b5",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "eea87c9f1b2c27d568e5c32571503feba84cfac6"
+      }
+    ],
+    "observed": "2026-12-14 11:32:16.270257+00:00",
+    "candidate": {
+      "base": "73cead8449dd803a3f911435c53a05c004848c65",
+      "head": "2c386b76e1f2d070bd3823df212d1bdbfc68a5eb",
+      "tree": "72a6a9f450896ed26d8d7cb9c7b31b1d082b5af8"
+    }
+  },
+  "host": {
+    "main": "049b28affab53cf9dc7d5206a8af3fd007823422",
+    "tree": "8173968e0ee7ec7ff756f5254e636b80cc0681ea",
+    "origin": "https://github.com/SpanFabric/host.git",
+    "branches": [
+      {
+        "name": "codex/archive-activation-7cb688a",
+        "head": "79ecbdcbadcaced2c4868cdac281cdb8f0d4ad71",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 5,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/archive-activation-94f42b7",
+        "head": "fb0a71dc62703d2cb36df9dd716291dad084a3b7",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 4,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/bootstrap-verification-bridge",
+        "head": "19bf28ebfb94f6fae594066a17036b8facee5ea6",
+        "local": true,
+        "remote": true,
+        "base": "19bf28ebfb94f6fae594066a17036b8facee5ea6",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37215535647/job/111475432505"
+          ],
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37215530577/job/111475419530"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37215535637/job/111475154934"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37215535647/job/111475154782"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37215530577/job/111475140065"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "codex/required-evidence-completion-2397fcc",
+        "head": "dbc7deb385a1f4e683067fdf7c6b4b0a546aef8e",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/required-evidence-completion-27b35d",
+        "head": "95a8395b249b3a9788c31db1368791cbdca76e0f",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/required-evidence-completion-36e4fe3",
+        "head": "ee434571cc9df2dcea8c224d09d9efb58d7f5c25",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/required-evidence-completion-ba1a480",
+        "head": "40685309f7b19cd451d743e534c49dd27b00472d",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/required-evidence-completion-cefb3b",
+        "head": "4d043f4e451eede4e416fa76c23eeeb2eb38601d",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "codex/verification-archive-repair-20261020",
+        "head": "9f6d2b4f1e8f972e67575eb8e49bae6b2bb3abae",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "host"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "4f1f84dbdfffa32fb6c089adbcc6e1a52b016b07",
+        "local": true,
+        "remote": false,
+        "base": "4f1f84dbdfffa32fb6c089adbcc6e1a52b016b07",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "12f4b9c6f9b83091b157b04fa1a4c9547b28c436",
+        "local": false,
+        "remote": true,
+        "base": "12f4b9c6f9b83091b157b04fa1a4c9547b28c436",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40286387248/job/121453084277"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40286387280/job/121450935281"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40286387248/job/121450934941"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "fix/shared-fb-001-20261022",
+        "head": "ae7af99cb160d94bb20c9a364441776f01b693e0",
+        "local": true,
+        "remote": false,
+        "base": "ae7af99cb160d94bb20c9a364441776f01b693e0",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "1155c885a7abeeea8ce847ec1c7774f34029b9eb",
+        "local": true,
+        "remote": false,
+        "base": "1155c885a7abeeea8ce847ec1c7774f34029b9eb",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "7733b67909e6d05e2333068ec9c22b2ead016130",
+        "local": false,
+        "remote": true,
+        "base": "7733b67909e6d05e2333068ec9c22b2ead016130",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/39789084696/job/119863338196"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/39789084696/job/119859969425"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/39789084600/job/119859968449"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "main",
+        "head": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "main",
+        "head": "049b28affab53cf9dc7d5206a8af3fd007823422",
+        "local": false,
+        "remote": true,
+        "base": "049b28affab53cf9dc7d5206a8af3fd007823422",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40292051781/job/121471585460"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40292051859/job/121469169924"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40292051781/job/121469169813"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "bfa86367070a0fb9282398ab973d01014ede3d78",
+        "local": true,
+        "remote": false,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".gitignore",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          ".steward/kit-client.json",
+          ".steward/kit-local-policy.json",
+          ".steward/kit-lock.yaml",
+          ".steward/kit.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "host"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "13b7e632fbbc8f6f572972a8dfc6287273ac2031",
+        "local": false,
+        "remote": true,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37233147844/job/111527128221"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/host/actions/runs/37233140507/job/111526923334"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37233147888/job/111526888070"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/37233147844/job/111526887698"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/host/actions/runs/37233140507/job/111526865687"
+          ]
+        ],
+        "pr": [
+          2
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "host"
+      },
+      {
+        "name": "verification/persist-merge-state-20261016",
+        "head": "2570448b5440063acf66d51d99a5a0fb8eb35f4b",
+        "local": true,
+        "remote": true,
+        "base": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261016.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/38892996836/job/116947447026"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/host/actions/runs/38892991515/job/116946830681"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/38892996836/job/116946756094"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/38892996884/job/116946755851"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/host/actions/runs/38892991515/job/116946737817"
+          ]
+        ],
+        "pr": [
+          3
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "host"
+      },
+      {
+        "name": "verification/post-merge-missing-parent-20261026",
+        "head": "b5ad66c3e081f9b31ece8c63d189d0ea6ab05b6d",
+        "local": true,
+        "remote": true,
+        "base": "b5ad66c3e081f9b31ece8c63d189d0ea6ab05b6d",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40290065228/job/121464626263"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40290065362/job/121462755867"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/host/actions/runs/40290065228/job/121462755282"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "host"
+      }
+    ],
+    "open_prs": [
+      {
+        "number": 3,
+        "head": "verification/persist-merge-state-20261016",
+        "sha": "2570448b5440063acf66d51d99a5a0fb8eb35f4b",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a"
+      },
+      {
+        "number": 2,
+        "head": "verification/persist-merge-state-20261004",
+        "sha": "13b7e632fbbc8f6f572972a8dfc6287273ac2031",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "2882a0c8956b7df2baa446d5b3e844643b2e1f8a"
+      }
+    ],
+    "observed": "2026-12-14 11:32:16.569683+00:00",
+    "candidate": {
+      "base": "049b28affab53cf9dc7d5206a8af3fd007823422",
+      "head": "d5a05871444e6383125949535d71460581eadc4a",
+      "tree": "fd21e9aa3422837939fbe84957641d66f880930c"
+    }
+  },
+  "windows": {
+    "main": "5bbb6a1c514ca98c638005de41922c228e115482",
+    "tree": "5a6fe93a8a0e47c118530751d4c92eda2657f818",
+    "origin": "https://github.com/SpanFabric/windows.git",
+    "branches": [
+      {
+        "name": "codex/archive-activation-7cb688a",
+        "head": "ea535e1ddcf17e1926c0040194580c16cc8c9a62",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 5,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/archive-activation-94f42b7",
+        "head": "9fc705071d508d2247e0192ce6b24fb1e45db4c1",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 4,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/bootstrap-verification-bridge",
+        "head": "a41e1e049529f3f238fabaf7c85d08f36ac6aa73",
+        "local": true,
+        "remote": true,
+        "base": "a41e1e049529f3f238fabaf7c85d08f36ac6aa73",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37215534488/job/111475390057"
+          ],
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37215528492/job/111475380937"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37215534646/job/111475152145"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37215534488/job/111475151527"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37215528492/job/111475134253"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/required-evidence-completion-2397fcc",
+        "head": "9c595fdbabd0ce47e3f2411c343ea0d559c01fc9",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/required-evidence-completion-27b35d",
+        "head": "66338c2d017d5687830543affacf5e96f6175be9",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/required-evidence-completion-36e4fe3",
+        "head": "5681535eb7180c083845d2a3ab60a2fab1c1c0d1",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/required-evidence-completion-ba1a480",
+        "head": "abf221e12080edf966f452bd14e1598a67082a46",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/required-evidence-completion-cefb3b",
+        "head": "d2cf69e9d6719d901c99939c707e9868b6fd198d",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "codex/verification-archive-repair-20261020",
+        "head": "c5bd7586ba8b620ca904797f911d725156f8acd6",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "windows"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "6bfa5d6835b0052df3bb6475d8c7e334605f96df",
+        "local": false,
+        "remote": true,
+        "base": "6bfa5d6835b0052df3bb6475d8c7e334605f96df",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40286373781/job/121452984636"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40286374101/job/121450893151"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40286373781/job/121450892487"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "b8936471e6c009aaae9d37365e08be637f11410d",
+        "local": true,
+        "remote": false,
+        "base": "b8936471e6c009aaae9d37365e08be637f11410d",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "fix/shared-fb-001-20261022",
+        "head": "9e89befdb8f2eade4a7800339fe5d4cee96609d5",
+        "local": true,
+        "remote": false,
+        "base": "9e89befdb8f2eade4a7800339fe5d4cee96609d5",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "83c6de7ae1406c103a35daa69d6e8c8bf8f48eaa",
+        "local": true,
+        "remote": false,
+        "base": "83c6de7ae1406c103a35daa69d6e8c8bf8f48eaa",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "54fda2a12a02159d767d7a0619de2950ae126835",
+        "local": false,
+        "remote": true,
+        "base": "54fda2a12a02159d767d7a0619de2950ae126835",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/39789074136/job/119862990828"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/39789074135/job/119859933836"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/39789074136/job/119859932628"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "main",
+        "head": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "main",
+        "head": "5bbb6a1c514ca98c638005de41922c228e115482",
+        "local": false,
+        "remote": true,
+        "base": "5bbb6a1c514ca98c638005de41922c228e115482",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40292015092/job/121471324935"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40292015092/job/121469051110"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40292015066/job/121469050823"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "7f65ebb05d639743984f29e2385111d103dcca00",
+        "local": true,
+        "remote": false,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".gitignore",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          ".steward/kit-client.json",
+          ".steward/kit-local-policy.json",
+          ".steward/kit-lock.yaml",
+          ".steward/kit.py",
+          "AGENTS.md",
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "windows"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "5311f087cec8f65b6517873a4fdbf6d78a01e7b3",
+        "local": false,
+        "remote": true,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261004.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37233093974/job/111526984537"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/windows/actions/runs/37233085164/job/111526758040"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37233093996/job/111526730678"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/37233093974/job/111526730607"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/windows/actions/runs/37233085164/job/111526705309"
+          ]
+        ],
+        "pr": [
+          2
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "windows"
+      },
+      {
+        "name": "verification/persist-merge-state-20261016",
+        "head": "8d2493675e8dfe85a42a7d4237afe25bafb75aa1",
+        "local": true,
+        "remote": true,
+        "base": "2ab28d03fa057920856500b69a2a2dc885f44385",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261016.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/38892986104/job/116947252027"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/windows/actions/runs/38892978263/job/116946800910"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/38892986104/job/116946720965"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/38892985541/job/116946717713"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/windows/actions/runs/38892978263/job/116946692507"
+          ]
+        ],
+        "pr": [
+          3
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "windows"
+      },
+      {
+        "name": "verification/post-merge-missing-parent-20261026",
+        "head": "130b4a387418ce984234fa13669e14abc15db489",
+        "local": true,
+        "remote": true,
+        "base": "130b4a387418ce984234fa13669e14abc15db489",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40290058161/job/121464304112"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40290058161/job/121462733786"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/windows/actions/runs/40290057584/job/121462731942"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "windows"
+      }
+    ],
+    "open_prs": [
+      {
+        "number": 3,
+        "head": "verification/persist-merge-state-20261016",
+        "sha": "8d2493675e8dfe85a42a7d4237afe25bafb75aa1",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "2ab28d03fa057920856500b69a2a2dc885f44385"
+      },
+      {
+        "number": 2,
+        "head": "verification/persist-merge-state-20261004",
+        "sha": "5311f087cec8f65b6517873a4fdbf6d78a01e7b3",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "2ab28d03fa057920856500b69a2a2dc885f44385"
+      }
+    ],
+    "observed": "2026-12-14 11:32:15.609650+00:00",
+    "candidate": null
+  },
+  "evals": {
+    "main": "b0aee9f7077e90aa5169c6ec28081803a58a2ba6",
+    "tree": "3edc2fc3bc8672ee6bd101372e1190bbe85ca5a5",
+    "origin": "https://github.com/SpanFabric/evals.git",
+    "branches": [
+      {
+        "name": "codex/archive-activation-7cb688a",
+        "head": "5f910e612b3bbc81d54dea049807bde63dd230d3",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 4,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/archive-activation-94f42b7",
+        "head": "9c6c08978ae0b278fa39a44bbc0d8b581a466a81",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/bootstrap-verification-bridge",
+        "head": "2dde2bece9720fec1a7b639813638b23725c577b",
+        "local": true,
+        "remote": true,
+        "base": "2dde2bece9720fec1a7b639813638b23725c577b",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/37215536544/job/111475397109"
+          ],
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/37215534038/job/111475325027"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/37215536544/job/111475157080"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/37215536522/job/111475157032"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/37215534038/job/111475150518"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/required-evidence-completion-2397fcc",
+        "head": "9d4e59b5703c83d00d0e2e960c4b5c208535ec90",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/required-evidence-completion-27b35d",
+        "head": "abe73c682ab03cde745568aa7afbdf9aafd03a4f",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/required-evidence-completion-36e4fe3",
+        "head": "90a1999c13079d250208a8fc821bbbf3db4b8bb7",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/required-evidence-completion-ba1a480",
+        "head": "6899e2a312288c33cebf739ca0f2233604c67aea",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/required-evidence-completion-cefb3b",
+        "head": "eddb66857b2bb5f6777598ff8145b08994cd7cb0",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "codex/verification-archive-repair-20261020",
+        "head": "566dfe8a249f0c09c1a0e49332c5eb02305301c4",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "evals"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "22bf009ae1c32fb966bf98a87fa1c496f40a3e70",
+        "local": true,
+        "remote": false,
+        "base": "22bf009ae1c32fb966bf98a87fa1c496f40a3e70",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "1fd7a1556514f2eedcdd1b148268bef27f3e4e75",
+        "local": false,
+        "remote": true,
+        "base": "1fd7a1556514f2eedcdd1b148268bef27f3e4e75",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40286396967/job/121452977718"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40286396967/job/121450966954"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40286396804/job/121450965701"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "fix/shared-fb-001-20261022",
+        "head": "36295a129c99ed07959d0a14773c4856cc7d93c2",
+        "local": true,
+        "remote": false,
+        "base": "36295a129c99ed07959d0a14773c4856cc7d93c2",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "aed0ed4c90ae4a8eb28c9ce775f93ef2c63c4170",
+        "local": true,
+        "remote": false,
+        "base": "aed0ed4c90ae4a8eb28c9ce775f93ef2c63c4170",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "7083b037c76ef82d9ebdfe71ba3afcbb55123603",
+        "local": false,
+        "remote": true,
+        "base": "7083b037c76ef82d9ebdfe71ba3afcbb55123603",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/39789094937/job/119863684612"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/39789094910/job/119860005038"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/39789094937/job/119860004426"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "main",
+        "head": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "main",
+        "head": "b0aee9f7077e90aa5169c6ec28081803a58a2ba6",
+        "local": false,
+        "remote": true,
+        "base": "b0aee9f7077e90aa5169c6ec28081803a58a2ba6",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40292091699/job/121471631607"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40292091665/job/121469299491"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40292091699/job/121469299436"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "97433ff0d56f377c049aa3cc96802580b077adc4",
+        "local": true,
+        "remote": false,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".gitignore",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          ".steward/kit-client.json",
+          ".steward/kit-local-policy.json",
+          ".steward/kit-lock.yaml",
+          ".steward/kit.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "evals"
+      },
+      {
+        "name": "verification/persist-merge-state-20261016",
+        "head": "da09b56043c6e00d9f0a9901c5b1044845371c56",
+        "local": true,
+        "remote": true,
+        "base": "a95824c922548df6072ed2f49c60405d8d6953b4",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261016.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/38893008589/job/116947373281"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/evals/actions/runs/38893004332/job/116946908754"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/38893008589/job/116946794313"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/38893008586/job/116946794243"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/evals/actions/runs/38893004332/job/116946780884"
+          ]
+        ],
+        "pr": [
+          2
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "evals"
+      },
+      {
+        "name": "verification/post-merge-missing-parent-20261026",
+        "head": "cbe73e67a64a2a92917cdaa4ccf4195f48873779",
+        "local": true,
+        "remote": true,
+        "base": "cbe73e67a64a2a92917cdaa4ccf4195f48873779",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40290076116/job/121464973352"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40290076243/job/121462788842"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/evals/actions/runs/40290076116/job/121462788419"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "evals"
+      }
+    ],
+    "open_prs": [
+      {
+        "number": 2,
+        "head": "verification/persist-merge-state-20261016",
+        "sha": "da09b56043c6e00d9f0a9901c5b1044845371c56",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "a95824c922548df6072ed2f49c60405d8d6953b4"
+      }
+    ],
+    "observed": "2026-12-14 11:32:15.749227+00:00",
+    "candidate": null
+  },
+  "docs": {
+    "main": "199cb97099a72fc845ba42625c22d6020dc50452",
+    "tree": "d967b508cb6f1ddb005cd01f187301314f565248",
+    "origin": "https://github.com/SpanFabric/docs.git",
+    "branches": [
+      {
+        "name": "codex/archive-activation-7cb688a",
+        "head": "fe5119249f52691c969e538d14e86c576251cc89",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 4,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/archive-activation-94f42b7",
+        "head": "e35fae38cd5b5361e9443ce8533917aaed351b15",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/bootstrap-verification-bridge",
+        "head": "d1bd4d060d82cccf55ebc574f03f650513d4590e",
+        "local": true,
+        "remote": true,
+        "base": "d1bd4d060d82cccf55ebc574f03f650513d4590e",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/37215538981/job/111475663746"
+          ],
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/37215534562/job/111475639115"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/37215538979/job/111475163996"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/37215538981/job/111475163674"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/37215534562/job/111475151880"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/required-evidence-completion-2397fcc",
+        "head": "92fb176abd213d492de217dbdd169b2db004ace9",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/required-evidence-completion-27b35d",
+        "head": "b0dd69f0588179c5aed3b246dcd8d35a3a07d376",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/required-evidence-completion-36e4fe3",
+        "head": "11679295cfc236f738203c893c0b2601123791b6",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/required-evidence-completion-ba1a480",
+        "head": "7ba8a7c18033d7eb08c2dd156fe021ad901e5e32",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/required-evidence-completion-cefb3b",
+        "head": "b0813691f4578f470dcee49db1393e66073c5627",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "codex/verification-archive-repair-20261020",
+        "head": "b8e52c45aaa0260299430686d7a33f44aee12050",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Local Kit/archival wiring only. Suspended pending debt. No deployment.",
+        "target": "docs"
+      },
+      {
+        "name": "docs/product-scope-v04-gpu-path-20261212",
+        "head": "721a5e7504f2dfb5e5b9b7e131d57982b51d694c",
+        "local": true,
+        "remote": false,
+        "base": "eb9757643dc7eb5ac676ddf8b6f3ae62cac1e9cd",
+        "unique": 47,
+        "files": [
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/BUILDER.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/annex-comparison.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/challenge.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/compare_annex.py",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/document-observations.csv",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/focused.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/focused.log.gz",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/governance.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/governance.log.gz",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/BREAKER-VERDICT.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/MANIFEST.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/ORIGINAL-BYTES.zip",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/REVIEW.md",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/annex-final.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/execution-notes.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/extra-source-checks.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/extra_source_checks.py",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/finalize_review.py",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/focused.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/full-suite-readback.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/governance.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/independent-checks.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/independent_checks.py",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/migration.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/original-records-independent.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/pdf-pages-independent.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/supplemental-checks.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/supplemental_checks.py",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/trusted.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/independent/typed-yaml-check.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/legacy-readback.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/migration.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/migration.log.gz",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/post-build.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/runs.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/suite.log",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/suite.log.gz",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/trusted-building.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/trusted-pending.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/typed-source-check.json",
+          "verification/reports/product-scope-v04-20261212/reconciliation-r2/unix-controls.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "v0.4 port to docs with standalone source checks and original multi-repository governance.",
+        "target": "docs"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "30ba948b65890fe8f4412db8941d4731b803af13",
+        "local": false,
+        "remote": true,
+        "base": "30ba948b65890fe8f4412db8941d4731b803af13",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40286410026/job/121453904902"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40286410112/job/121451008170"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40286410026/job/121451008089"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "8f4719f876947ac14b2f756ed9ff63911a30109b",
+        "local": true,
+        "remote": false,
+        "base": "8f4719f876947ac14b2f756ed9ff63911a30109b",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "fix/shared-fb-001-20261022",
+        "head": "5b80beaa6fd3783a3241265916801b6875ec05d1",
+        "local": true,
+        "remote": false,
+        "base": "5b80beaa6fd3783a3241265916801b6875ec05d1",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "f67425b7cca718af2267c0d97b907363cdd3f3b6",
+        "local": true,
+        "remote": false,
+        "base": "f67425b7cca718af2267c0d97b907363cdd3f3b6",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "6fa6165037bfe543667e7f6478741880a03a082f",
+        "local": false,
+        "remote": true,
+        "base": "6fa6165037bfe543667e7f6478741880a03a082f",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/39789099475/job/119864380543"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/39789099475/job/119860021185"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/39789099520/job/119860021050"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "host/local-neptune-core-20261213",
+        "head": "fba0a191ea5f9b1ea6b8fe1f306720cf57cb2e1d",
+        "local": true,
+        "remote": false,
+        "base": "9c7c64e713c4a7000193580343810dd0d7828ab5",
+        "unique": 54,
+        "files": [
+          "verification/reports/local-neptune-core-20261213/.gitattributes",
+          "verification/reports/local-neptune-core-20261213/BUILDER.json",
+          "verification/reports/local-neptune-core-20261213/STATUS.md",
+          "verification/reports/local-neptune-core-20261213/builder-raw.zip",
+          "verification/reports/local-neptune-core-20261213/challenge.zip",
+          "verification/reports/local-neptune-core-20261213/independent/BREAKER.json",
+          "verification/reports/local-neptune-core-20261213/independent/RAW-MANIFEST.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/adversarial/adversarial.cpp",
+          "verification/reports/local-neptune-core-20261213/independent/raw/adversarial/compile.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/adversarial/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/adversarial/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/adversarial/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/green/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/green/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/green/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/green/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/lifecycle/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/lifecycle/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/lifecycle/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/local.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/01-software-297990762/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/01-software-297990762/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/01-software-297990762/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/01-software-297990762/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/02-missing-4280161403/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/02-missing-4280161403/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/02-missing-4280161403/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/02-missing-4280161403/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/03-green-449983502/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/03-green-449983502/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/03-green-449983502/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/03-green-449983502/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/03-green-449983502/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/04-red-1054002814/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/04-red-1054002814/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/04-red-1054002814/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/04-red-1054002814/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/04-red-1054002814/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/05-wrong-3297198658/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/05-wrong-3297198658/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/05-wrong-3297198658/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/05-wrong-3297198658/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/06-omit-2574240205/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/06-omit-2574240205/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/06-omit-2574240205/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/06-omit-2574240205/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/06-omit-2574240205/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/07-map-busy-4076530315/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/07-map-busy-4076530315/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/07-map-busy-4076530315/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/07-map-busy-4076530315/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/07-map-busy-4076530315/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/08-timeout-3058937754/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/08-timeout-3058937754/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/08-timeout-3058937754/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/08-timeout-3058937754/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/09-green-2379767344/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/09-green-2379767344/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/09-green-2379767344/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/09-green-2379767344/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/09-green-2379767344/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/10-red-2651975811/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/10-red-2651975811/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/10-red-2651975811/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/10-red-2651975811/result.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/10-red-2651975811/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/config.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/proof/observations.json",
+          "verification/reports/local-neptune-core-20261213/independent/raw/red/err.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/red/out.log",
+          "verification/reports/local-neptune-core-20261213/independent/raw/red/pixels.rgba",
+          "verification/reports/local-neptune-core-20261213/independent/raw/red/started.json",
+          "verification/reports/local-neptune-core-20261213/independent/trusted.json",
+          "verification/reports/local-neptune-core-20261213/tests.json",
+          "verification/reports/local-neptune-core-20261213/trusted.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Cumulative R1, Core and IPC delta at 118a2a83. Shared contract in platform. Historical package retained on staging.",
+        "target": "platform + host"
+      },
+      {
+        "name": "host/local-session-ipc-20261213",
+        "head": "118a2a83ff7ac60c2b5b5878a29a24694d1b6615",
+        "local": true,
+        "remote": false,
+        "base": "564329cb74de97f2de275f3ea8bb27143462e1bc",
+        "unique": 56,
+        "files": [
+          "verification/reports/local-session-ipc-20261213/BUILDER.json",
+          "verification/reports/local-session-ipc-20261213/STATUS.md",
+          "verification/reports/local-session-ipc-20261213/builder-raw.zip",
+          "verification/reports/local-session-ipc-20261213/independent/BREAKER.json",
+          "verification/reports/local-session-ipc-20261213/independent/RAW-MANIFEST.json",
+          "verification/reports/local-session-ipc-20261213/independent/SHA256SUMS.json",
+          "verification/reports/local-session-ipc-20261213/independent/adversarial.log",
+          "verification/reports/local-session-ipc-20261213/independent/adversarial.py",
+          "verification/reports/local-session-ipc-20261213/independent/build.log",
+          "verification/reports/local-session-ipc-20261213/independent/core-regression.log",
+          "verification/reports/local-session-ipc-20261213/independent/demo.log",
+          "verification/reports/local-session-ipc-20261213/independent/frozen-binding.json",
+          "verification/reports/local-session-ipc-20261213/independent/raw-evidence.zip",
+          "verification/reports/local-session-ipc-20261213/independent/run-path.txt",
+          "verification/reports/local-session-ipc-20261213/independent/seal.py",
+          "verification/reports/local-session-ipc-20261213/independent/tests.log",
+          "verification/reports/local-session-ipc-20261213/independent/trusted.log",
+          "verification/reports/local-session-ipc-20261213/tests.json",
+          "verification/reports/local-session-ipc-20261213/trusted.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Cumulative R1, Core and IPC delta at 118a2a83. Shared contract in platform. Historical package retained on staging.",
+        "target": "platform + host"
+      },
+      {
+        "name": "host/up003-r1-hardware-fd-20261213",
+        "head": "56cb1cbe049d96832ab8b4234362a70732d97f23",
+        "local": true,
+        "remote": false,
+        "base": "ec82193fc838ab7b51feac5efabb930d18472f0c",
+        "unique": 52,
+        "files": [
+          "verification/reports/up003-r1/20261213/.gitattributes",
+          "verification/reports/up003-r1/20261213/BUILDER.json",
+          "verification/reports/up003-r1/20261213/STATUS.md",
+          "verification/reports/up003-r1/20261213/diagnostics.zip",
+          "verification/reports/up003-r1/20261213/first-review/challenge.md",
+          "verification/reports/up003-r1/20261213/first-review/diagnostics.zip",
+          "verification/reports/up003-r1/20261213/first-review/hardware.tar.gz",
+          "verification/reports/up003-r1/20261213/first-review/independent/BREAKER.json",
+          "verification/reports/up003-r1/20261213/first-review/independent/BREAKER.md",
+          "verification/reports/up003-r1/20261213/first-review/independent/final-status.txt",
+          "verification/reports/up003-r1/20261213/first-review/independent/raw.tar.gz",
+          "verification/reports/up003-r1/20261213/first-review/package-checks.zip",
+          "verification/reports/up003-r1/20261213/first-review/tests.json",
+          "verification/reports/up003-r1/20261213/first-review/trusted.json",
+          "verification/reports/up003-r1/20261213/hardware.tar.gz",
+          "verification/reports/up003-r1/20261213/independent/BREAKER.json",
+          "verification/reports/up003-r1/20261213/independent/BREAKER.md",
+          "verification/reports/up003-r1/20261213/independent/adversarial.json",
+          "verification/reports/up003-r1/20261213/independent/builder-raw-crosscheck.json",
+          "verification/reports/up003-r1/20261213/independent/final-status.txt",
+          "verification/reports/up003-r1/20261213/independent/package.json",
+          "verification/reports/up003-r1/20261213/independent/raw.tar.gz",
+          "verification/reports/up003-r1/20261213/independent/trusted.json",
+          "verification/reports/up003-r1/20261213/independent/units.json",
+          "verification/reports/up003-r1/20261213/package-checks.zip",
+          "verification/reports/up003-r1/20261213/tests.json",
+          "verification/reports/up003-r1/20261213/trusted.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Cumulative R1, Core and IPC delta at 118a2a83. Shared contract in platform. Historical package retained on staging.",
+        "target": "platform + host"
+      },
+      {
+        "name": "host/up003-r1-neptune-20261212",
+        "head": "e0014d7d565b51db282ac0e6087299348733e509",
+        "local": true,
+        "remote": false,
+        "base": "d1fa5952f86baa34cad55a794c153a5c13d601ee",
+        "unique": 49,
+        "files": [
+          "verification/reports/up003-r1/20261212/BUILDER.json",
+          "verification/reports/up003-r1/20261212/STATUS.md",
+          "verification/reports/up003-r1/20261212/check.V1OwR1.json",
+          "verification/reports/up003-r1/20261212/check.V1OwR1.zip",
+          "verification/reports/up003-r1/20261212/checks-d1fa5952f.json",
+          "verification/reports/up003-r1/20261212/fd-control.json",
+          "verification/reports/up003-r1/20261212/fd-isolated.json",
+          "verification/reports/up003-r1/20261212/icd-probes.json",
+          "verification/reports/up003-r1/20261212/independent/BREAKER.json",
+          "verification/reports/up003-r1/20261212/independent/BREAKER.md",
+          "verification/reports/up003-r1/20261212/independent/adversarial.json",
+          "verification/reports/up003-r1/20261212/independent/cpu.json",
+          "verification/reports/up003-r1/20261212/independent/cpu_vulkan.json",
+          "verification/reports/up003-r1/20261212/independent/digest.json",
+          "verification/reports/up003-r1/20261212/independent/dzn_vulkan.json",
+          "verification/reports/up003-r1/20261212/independent/execution-index.json",
+          "verification/reports/up003-r1/20261212/independent/hardware.json",
+          "verification/reports/up003-r1/20261212/independent/historical-regression.json",
+          "verification/reports/up003-r1/20261212/independent/historical/baseline.json",
+          "verification/reports/up003-r1/20261212/independent/historical/license-manifest.json",
+          "verification/reports/up003-r1/20261212/independent/historical/smoke.c",
+          "verification/reports/up003-r1/20261212/independent/inventory.json",
+          "verification/reports/up003-r1/20261212/independent/paths.json",
+          "verification/reports/up003-r1/20261212/independent/receipt-crosscheck.json",
+          "verification/reports/up003-r1/20261212/independent/replay-raw.tar",
+          "verification/reports/up003-r1/20261212/independent/units.json",
+          "verification/reports/up003-r1/20261212/independent/wsl_paths.json",
+          "verification/reports/up003-r1/20261212/regression-d1fa5952f.json",
+          "verification/reports/up003-r1/20261212/trusted-d1fa5952f.json",
+          "verification/reports/up003-r1/20261212/windows-enumeration.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Cumulative R1, Core and IPC delta at 118a2a83. Shared contract in platform. Historical package retained on staging.",
+        "target": "platform + host"
+      },
+      {
+        "name": "main",
+        "head": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "main",
+        "head": "199cb97099a72fc845ba42625c22d6020dc50452",
+        "local": false,
+        "remote": true,
+        "base": "199cb97099a72fc845ba42625c22d6020dc50452",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40292128839/job/121472419474"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40292128839/job/121469415533"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40292128618/job/121469414310"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      },
+      {
+        "name": "migration/initial-target-base-bootstrap-20261104",
+        "head": "dd902786d16637eac0ad8c77c86af430c28230c9",
+        "local": true,
+        "remote": false,
+        "base": "4d28c2c4e563f4a286a1ecc331f6c178eaf5fabb",
+        "unique": 42,
+        "files": [
+          "verification/reports/initial-target-bootstrap-20261104/STATUS-v5.md",
+          "verification/reports/initial-target-bootstrap-20261104/retire_builder_v5.ps1",
+          "verification/reports/initial-target-bootstrap-20261104/v5-BUILDER-RUNTIME-RETIREMENT.json",
+          "verification/reports/initial-target-bootstrap-20261104/v5-FINAL-METADATA-ORIGINALS.zip",
+          "verification/reports/initial-target-bootstrap-20261104/v5-METADATA-native-trusted.json",
+          "verification/reports/initial-target-bootstrap-20261104/v5-METADATA-native-trusted.log"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Staging scanner, governance and target/bootstrap only. Requires separate monorepo destination and promotion. Preserved locally.",
+        "target": "docs"
+      },
+      {
+        "name": "migration/monorepo-governance-20261104",
+        "head": "b94ca8163486763f6bb8fc0a23a5f365ab8cddbc",
+        "local": true,
+        "remote": false,
+        "base": "8ccd16cac4b5ea20ecb0df4a723f3ce470756e26",
+        "unique": 16,
+        "files": [
+          "verification/reports/governance-independent-20261104/DELIVERY.json",
+          "verification/reports/governance-independent-20261104/FINAL-BUILDER-READBACKS.zip",
+          "verification/reports/governance-independent-20261104/README.md",
+          "verification/reports/governance-independent-20261104/READY-MANIFEST.json",
+          "verification/reports/governance-independent-20261104/READY-ORIGINAL.zip",
+          "verification/reports/governance-independent-20261104/READY-REPORT.json",
+          "verification/reports/governance-remediation-20261104/final-github-readback.json",
+          "verification/reports/governance-remediation-20261104/final-native-trusted.json",
+          "verification/reports/governance-remediation-20261104/final-native-trusted.log",
+          "verification/reports/governance-remediation-20261104/final-trusted.sh",
+          "verification/reports/governance-remediation-20261104/final_github.py",
+          "verification/reports/governance-remediation-20261104/final_workspace.py",
+          "verification/reports/governance-remediation-20261104/preserve_independent.py",
+          "verification/reports/governance-remediation-20261104/run_final_trusted.py",
+          "verification/reports/governance-remediation-20261104/workspace-final-readback.json"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Staging scanner, governance and target/bootstrap only. Requires separate monorepo destination and promotion. Preserved locally.",
+        "target": "docs"
+      },
+      {
+        "name": "migration/scanner-reviewed-20261104",
+        "head": "99ea5f854300a604358326112c14200da69a7bba",
+        "local": true,
+        "remote": false,
+        "base": "7920ec31fed535b23b144441a4d8cce26ca88dce",
+        "unique": 8,
+        "files": [
+          "verification/reports/independent-review-20261104/BREAKER_FAILED-manifest.json",
+          "verification/reports/independent-review-20261104/BREAKER_FAILED-originals.zip",
+          "verification/reports/independent-review-20261104/BREAKER_FAILED-report.md",
+          "verification/reports/independent-review-20261104/DELIVERY.json",
+          "verification/reports/independent-review-20261104/FINAL-BUILDER-READBACKS.zip",
+          "verification/reports/independent-review-20261104/README.md",
+          "verification/reports/independent-review-20261104/READY-scanner-slice-manifest.json",
+          "verification/reports/independent-review-20261104/READY-scanner-slice-originals.zip",
+          "verification/reports/independent-review-20261104/READY-scanner-slice-report.json",
+          "verification/reports/independent-review-20261104/READY-scanner-slice-report.md"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Staging scanner, governance and target/bootstrap only. Requires separate monorepo destination and promotion. Preserved locally.",
+        "target": "docs"
+      },
+      {
+        "name": "migration/target-bootstrap-preflight-20261104",
+        "head": "9b62126444bdbadfd8e7ad7afbd5ad91655e9abb",
+        "local": true,
+        "remote": false,
+        "base": "8c161b4e010fd6016b911a8aefb769c0c65a4b8f",
+        "unique": 29,
+        "files": [
+          "verification/reports/bootstrap-preflight-independent-20261104/READY-ORIGINAL.zip",
+          "verification/reports/bootstrap-preflight-independent-20261104/READY-REPORT.json",
+          "verification/reports/bootstrap-preflight-independent-20261104/READY-TRANSFER.json",
+          "verification/reports/bootstrap-readonly-remediation-20261104/STATUS.md"
+        ],
+        "in_main": false,
+        "in_ipc": true,
+        "ci": [],
+        "pr": [],
+        "disposition": "Staging scanner, governance and target/bootstrap only. Requires separate monorepo destination and promotion. Preserved locally.",
+        "target": "docs"
+      },
+      {
+        "name": "product/up-003-virglrenderer-baseline",
+        "head": "2e3264cca7309cc8c435b060672bdda79cc8c1a5",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 3,
+        "files": [
+          "governance/05-upstreams/baselines/UP-003/20261022/.gitattributes",
+          "governance/05-upstreams/baselines/UP-003/20261022/README.md",
+          "governance/05-upstreams/baselines/UP-003/20261022/baseline.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/evidence-files.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/license-manifest.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/licenses/dxvk-LICENSE",
+          "governance/05-upstreams/baselines/UP-003/20261022/licenses/libc6-copyright",
+          "governance/05-upstreams/baselines/UP-003/20261022/licenses/libepoxy0-copyright",
+          "governance/05-upstreams/baselines/UP-003/20261022/licenses/virglrenderer-COPYING",
+          "governance/05-upstreams/baselines/UP-003/20261022/patch-baseline.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-artifacts.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-config.h",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-dynamic.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-dynamic.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-intro-buildoptions.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-intro-dependencies.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-intro-projectinfo.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-ldd.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-ldd.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-meson-log.txt",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-server-dynamic.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-server-dynamic.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-source-archive.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-source-archive.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-status.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-status.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-symbols.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b1-symbols.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-artifacts.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-config.h",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-dynamic.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-dynamic.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-intro-buildoptions.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-intro-dependencies.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-intro-projectinfo.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-ldd.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-ldd.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-meson-log.txt",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-server-dynamic.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-server-dynamic.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-source-archive.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-source-archive.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-status.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-status.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-symbols.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/b2-symbols.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/build.py",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/commands.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/comparison.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/configure-sdk.py",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/docs-tests.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/header-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/header-sdk.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/header.py",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/negative-missing-library.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/negative-missing-library.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/prepare-1792662239041049880.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/prepare-1792662239250785088.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/prepare-1792662252175505036.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/artifacts-1.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/artifacts-2.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-negative.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-negative.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-smoke-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-smoke-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-smoke.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-smoke.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-status.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b1-status.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-negative.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-negative.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-smoke-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-smoke-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-smoke.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-smoke.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-status.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/b2-status.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-identity.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-identity.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build1-source-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-identity.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-identity.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/build2-source-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/commands.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/comparison.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/driver.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/driver.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/package-versions.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/package-versions.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-identity.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-identity.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-04f10f650d514df88b76d25e83db360142c7b174.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-04f10f650d514df88b76d25e83db360142c7b174.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-0e79a703db8b23004c77dbabacf25ed2d41f0bd9.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-0e79a703db8b23004c77dbabacf25ed2d41f0bd9.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-275e6459c7ab1ddd4b125f28d0440716e4888078.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-275e6459c7ab1ddd4b125f28d0440716e4888078.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-5d94bb4dcc968cccce1f601324fcaf3eda92a52b.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-5d94bb4dcc968cccce1f601324fcaf3eda92a52b.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-9df86f2341616ef1888ae59919feaa6d4fad693d.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-9df86f2341616ef1888ae59919feaa6d4fad693d.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-c8ad050fcb29e42a2f57d9f59e97488f465c436d.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-sub-c8ad050fcb29e42a2f57d9f59e97488f465c436d.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-submodules.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/sdk-submodules.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/version-meson.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/version-meson.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/version-ninja.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/version-ninja.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/version-pkg-config.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-failed-layout/version-pkg-config.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/artifacts-1.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/artifacts-2.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-negative.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-negative.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-smoke-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-smoke-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-smoke.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-smoke.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-status.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b1-status.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-negative.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-negative.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-smoke-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-smoke-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-smoke.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-smoke.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-status.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/b2-status.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-identity.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-identity.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build1-source-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-identity.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-identity.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/build2-source-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/commands.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/comparison.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/driver.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/driver.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/package-versions.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/package-versions.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-checkout.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-checkout.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-configure.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-configure.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-fetch.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-fetch.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-identity.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-identity.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-init.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-init.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-remote.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-remote.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-04f10f650d514df88b76d25e83db360142c7b174.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-04f10f650d514df88b76d25e83db360142c7b174.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-0e79a703db8b23004c77dbabacf25ed2d41f0bd9.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-0e79a703db8b23004c77dbabacf25ed2d41f0bd9.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-275e6459c7ab1ddd4b125f28d0440716e4888078.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-275e6459c7ab1ddd4b125f28d0440716e4888078.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-5d94bb4dcc968cccce1f601324fcaf3eda92a52b.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-5d94bb4dcc968cccce1f601324fcaf3eda92a52b.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-9df86f2341616ef1888ae59919feaa6d4fad693d.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-9df86f2341616ef1888ae59919feaa6d4fad693d.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-c8ad050fcb29e42a2f57d9f59e97488f465c436d.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-sub-c8ad050fcb29e42a2f57d9f59e97488f465c436d.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-submodules.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/sdk-submodules.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/version-meson.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/version-meson.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/version-ninja.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/version-ninja.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/version-pkg-config.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/replay-pass/version-pkg-config.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-1792662170524353067.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-1792662170566788267.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-1792662171778309167.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-1792662173980737067.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-1792662204066509134.log",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-cflags.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-cflags.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-configure-linux.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-configure-linux.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-dxvk-d3d11-uninstalled.pc",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk-dxvk-dxgi-uninstalled.pc",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/sdk.py",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-build1.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-build1.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-build2.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-build2.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-commands.json",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-compile.stderr",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke-compile.stdout",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke.c",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/smoke.py",
+          "governance/05-upstreams/baselines/UP-003/20261022/raw/virgl-version.h",
+          "governance/05-upstreams/baselines/UP-003/20261022/reproduce.py",
+          "governance/05-upstreams/baselines/UP-003/20261022/sbom.spdx.json",
+          "governance/05-upstreams/upstreams.yaml",
+          "governance/12-machine-readable/upstreams.yaml",
+          "tests/verification/test_up003_baseline.py",
+          "verification/reports/UP003-20261022/canonical-after.json",
+          "verification/reports/UP003-20261022/canonical-before.json",
+          "verification/reports/UP003-20261022/direct-validator.log",
+          "verification/reports/UP003-20261022/docs-final-tests.log",
+          "verification/reports/UP003-20261022/trusted-before-metadata.log",
+          "verification/reports/UP003-20261022/upstream-refs.json",
+          "verification/reports/UP003_BUILDER_20261022.json",
+          "verification/reports/UP003_CHANGED_FILES_20261022.json",
+          "verification/reports/UP003_FRESH_BREAKER_HANDOFF_20261022.md",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Original history fails lifecycle and omits symlinks. Pinned fixtures and corrected R1 audit in host. No replay of invalid edge.",
+        "target": "host"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "87140aea5b50a621943f20a99e45cbdaf46e8e25",
+        "local": true,
+        "remote": false,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".gitignore",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          ".steward/kit-client.json",
+          ".steward/kit-local-policy.json",
+          ".steward/kit-lock.yaml",
+          ".steward/kit.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "docs"
+      },
+      {
+        "name": "verification/persist-merge-state-20261016",
+        "head": "3f3c13338c8353e426606ce778fba7779f961b14",
+        "local": true,
+        "remote": true,
+        "base": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261016.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/38893023282/job/116947919387"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/docs/actions/runs/38893017657/job/116947054443"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/38893023282/job/116946842429"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/38893023221/job/116946842325"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/docs/actions/runs/38893017657/job/116946823672"
+          ]
+        ],
+        "pr": [
+          2
+        ],
+        "disposition": "Historical merge-state predecessor superseded by protected post-merge record. Conflicting PR not reusable. Local Kit overlay suspended.",
+        "target": "docs"
+      },
+      {
+        "name": "verification/post-merge-missing-parent-20261026",
+        "head": "91a08a6915255e171fdf6f423a3dc0b09cfdc0c7",
+        "local": true,
+        "remote": true,
+        "base": "91a08a6915255e171fdf6f423a3dc0b09cfdc0c7",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40290085749/job/121465729347"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40290085749/job/121462819105"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/docs/actions/runs/40290085474/job/121462818769"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Already reachable on protected main.",
+        "target": "docs"
+      }
+    ],
+    "open_prs": [
+      {
+        "number": 2,
+        "head": "verification/persist-merge-state-20261016",
+        "sha": "3f3c13338c8353e426606ce778fba7779f961b14",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "0ee004ae6d4b7caa96a666275c65f5412a8b6eee"
+      }
+    ],
+    "observed": "2026-12-14 11:32:25.268730+00:00",
+    "candidate": {
+      "base": "199cb97099a72fc845ba42625c22d6020dc50452",
+      "head": "7fec907c2e6e1e89329f2d8c5476d395f4930924",
+      "tree": "259edda052f4e54d1ee682a4272aa201319bf877"
+    }
+  },
+  ".github": {
+    "main": "afeace7dec2ffb53fc8ee0eaf486680e20a29ea2",
+    "tree": "a47b567f3f8ddc72d3e3ad592c0a22414c016017",
+    "origin": "https://github.com/SpanFabric/.github.git",
+    "branches": [
+      {
+        "name": "codex/archive-activation-7cb688a",
+        "head": "fae39ae2f5baeacbddde3c46011e69092680f606",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 4,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/archive-activation-94f42b7",
+        "head": "06485c31561a563f6bddab9c5f71b7a6932f6d0d",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 3,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/bootstrap-verification-bridge",
+        "head": "c53ae698dac4d55e227e33deb1ac9cebf03df9e0",
+        "local": true,
+        "remote": true,
+        "base": "c53ae698dac4d55e227e33deb1ac9cebf03df9e0",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/37215536252/job/111475410935"
+          ],
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/37215540913/job/111475407139"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/37215540913/job/111475169227"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/37215540909/job/111475169156"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/37215536252/job/111475156467"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/required-evidence-completion-2397fcc",
+        "head": "9f3a8f11a56780b2f13935a4ea98ccf6636366d3",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/required-evidence-completion-27b35d",
+        "head": "1e6b66f2902eaed97328157ea77f23dca9533679",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/required-evidence-completion-36e4fe3",
+        "head": "d7343087a9a130bccd27785ab45ce2c613fbea80",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/required-evidence-completion-ba1a480",
+        "head": "6f6ae1da2e55031928845be44074062925fbc319",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/required-evidence-completion-cefb3b",
+        "head": "092c04682268eb79c207da40efd465176c499930",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "codex/verification-archive-repair-20261020",
+        "head": "1bb7bd0090fbd465ab72ed67bd6694e0f7c1aa15",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "5d98d5b2cced336bcaefe1e0d5598bc313074af6",
+        "local": false,
+        "remote": true,
+        "base": "5d98d5b2cced336bcaefe1e0d5598bc313074af6",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40286420253/job/121453093991"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40286420240/job/121451040690"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40286420253/job/121451040635"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "fix/missing-parent-fixture-20261022",
+        "head": "e324f2f2e59a1c1748255c579652fb0d4360330d",
+        "local": true,
+        "remote": false,
+        "base": "e324f2f2e59a1c1748255c579652fb0d4360330d",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "fix/shared-fb-001-20261022",
+        "head": "746f75e4364d7d7db00989506144573ce90cc125",
+        "local": true,
+        "remote": false,
+        "base": "746f75e4364d7d7db00989506144573ce90cc125",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "9227467b2dbb44560522f1756a8aa7d07d97e533",
+        "local": true,
+        "remote": false,
+        "base": "9227467b2dbb44560522f1756a8aa7d07d97e533",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "fix/verification-gate-first-push-20261016",
+        "head": "fc2bafeb23e4db361933354a6632b04a24b1dcde",
+        "local": false,
+        "remote": true,
+        "base": "fc2bafeb23e4db361933354a6632b04a24b1dcde",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/39789110260/job/119863458887"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/39789110260/job/119860059035"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/39789110258/job/119860058703"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "main",
+        "head": "afeace7dec2ffb53fc8ee0eaf486680e20a29ea2",
+        "local": false,
+        "remote": true,
+        "base": "afeace7dec2ffb53fc8ee0eaf486680e20a29ea2",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40292160610/job/121471938712"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40292160670/job/121469515594"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40292160610/job/121469515235"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "main",
+        "head": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "verification/persist-merge-state-20261004",
+        "head": "9133634b16790fffb23a4084bdebeb550645bc62",
+        "local": true,
+        "remote": false,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 2,
+        "files": [
+          ".codex/hooks.json",
+          ".steward/ARCHIVE.md",
+          ".steward/archive-binding.json",
+          ".steward/archive-completion.json",
+          ".steward/complete-evidence.py",
+          "AGENTS.md"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "verification/persist-merge-state-20261016",
+        "head": "691bdfb00c97f9d99bee4d6f86c5b30cfceca328",
+        "local": true,
+        "remote": true,
+        "base": "b13a1444757fbffc08de01476dcc32ec0117de59",
+        "unique": 1,
+        "files": [
+          "verification/reports/MERGE_HOSTING_GATE_MERGE_STATE_20261016.json",
+          "verification/state.yaml"
+        ],
+        "in_main": false,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/38893037294/job/116947426525"
+          ],
+          [
+            "verification-gate",
+            "failure",
+            "https://github.com/SpanFabric/.github/actions/runs/38893032186/job/116946980645"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/38893037332/job/116946887754"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/38893037294/job/116946887491"
+          ],
+          [
+            "windows-trusted-runner",
+            "failure",
+            "https://github.com/SpanFabric/.github/actions/runs/38893032186/job/116946871108"
+          ]
+        ],
+        "pr": [
+          2
+        ],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      },
+      {
+        "name": "verification/post-merge-missing-parent-20261026",
+        "head": "d1c25f1f010c2d7308608be23a6a17a83fc4b6c1",
+        "local": true,
+        "remote": true,
+        "base": "d1c25f1f010c2d7308608be23a6a17a83fc4b6c1",
+        "unique": 0,
+        "files": [],
+        "in_main": true,
+        "in_ipc": false,
+        "ci": [
+          [
+            "verification-gate",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40290093548/job/121465143631"
+          ],
+          [
+            "bootstrap-integrity",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40290093541/job/121462844088"
+          ],
+          [
+            "windows-trusted-runner",
+            "success",
+            "https://github.com/SpanFabric/.github/actions/runs/40290093548/job/121462843905"
+          ]
+        ],
+        "pr": [],
+        "disposition": "Separate organization repository. Excluded.",
+        "target": ".github"
+      }
+    ],
+    "open_prs": [
+      {
+        "number": 2,
+        "head": "verification/persist-merge-state-20261016",
+        "sha": "691bdfb00c97f9d99bee4d6f86c5b30cfceca328",
+        "base": "main",
+        "title": "verification: persist merge hosting state",
+        "mergeable_state": "dirty",
+        "base_sha": "b13a1444757fbffc08de01476dcc32ec0117de59"
+      }
+    ],
+    "observed": "2026-12-14 11:32:16.098662+00:00",
+    "candidate": null
+  }
+}
