@@ -3,12 +3,12 @@
   "bridge_version": "manual-verification-bridge-v1",
   "repository": "docs",
   "authority_mode": "MANUAL_AUTHORITY",
-  "status": "READY_FOR_OWNER_ACCEPTANCE",
-  "previous_status": "INDEPENDENT_REVIEW_PENDING",
+  "status": "ACCEPTED",
+  "previous_status": "READY_FOR_OWNER_ACCEPTANCE",
   "transition": {
-    "from": "INDEPENDENT_REVIEW_PENDING",
-    "to": "READY_FOR_OWNER_ACCEPTANCE",
-    "authority": "FRESH_BREAKER"
+    "authority": "OWNER",
+    "from": "READY_FOR_OWNER_ACCEPTANCE",
+    "to": "ACCEPTED"
   },
   "risk": {
     "class": "R3",
@@ -442,6 +442,19 @@
       "verdict": "READY_FOR_OWNER_ACCEPTANCE",
       "report_path": "verification/reports/product-integration-20261214/independent/BREAKER.json",
       "report_sha256": "b6abd3f00b50e88c8803dc70684c2fd45a7d00264d19c6f961d4faebe8443b81"
+    },
+    {
+      "id": "OWNER-ACCEPTANCE-PRODUCT-INTEGRATION-DOCS",
+      "type": "ACCEPTANCE",
+      "producer": "OWNER",
+      "role": "OWNER",
+      "authority": "MANUAL_AUTHORITY",
+      "commit_sha": "7fec907c2e6e1e89329f2d8c5476d395f4930924",
+      "review_subject_digest": "8bb18832b1b3d0c0c95d00212865ea77eb9b8f5cd247ab9b99939c4837d38fbb",
+      "created_at": "2026-12-15T09:59:36.060526+00:00",
+      "verdict": "ACCEPTED",
+      "active": true,
+      "report_path": "verification/reports/product-integration-20261214/OWNER-ACCEPTANCE.json"
     }
   ],
   "remediation_inputs": [
