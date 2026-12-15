@@ -10446,3 +10446,962 @@ requirements:
   - PHASE-004
   risk_if_violated: Can invalidate compatibility, correctness, safety, independence
     or evidence integrity depending on component.
+
+# Current supplement; original records above remain byte-for-byte unchanged.
+current_clarifications: {
+  "schema_version": "1.0",
+  "updated": "2026-12-12",
+  "authority": "CURRENT_USER_REQUEST_NOT_OWNER_ACCEPTANCE",
+  "base_commit": "dd902786d16637eac0ad8c77c86af430c28230c9",
+  "preservation": {
+    "02-requirements/requirement-index.json": "523d81b567fbeea974bd138191d6d0122c3af930cc30d87c1edd753c7b6b488e",
+    "02-requirements/requirement-index.yaml": "3455f67a0de0fa102fec8911d015e120f635e4c2d7ba03d4d4c295c899024743",
+    "12-machine-readable/phases.yaml": "88526ef2349805cccfaa6e2f604cbb2e050047f0177ae4096d310345309723f0",
+    "invariants_tail_sha256": "75bc3bf8b60036a99c7b9a373802f335e7ff965842681639b110a976ca7e8d7a",
+    "requirements_prefix_sha256": "3455f67a0de0fa102fec8911d015e120f635e4c2d7ba03d4d4c295c899024743",
+    "requirements_prefix_bytes": 367472
+  },
+  "original_counts": {
+    "requirements": 396,
+    "fields_per_requirement": 14,
+    "invariants": 35,
+    "phases": 43
+  },
+  "source": {
+    "pdf_sha256": "440ccd64fc6bd68a911fba3b93f719050c8b6c92123d497771544b0fefad0bc5",
+    "pdf": "verification/reports/product-scope-v04-20261212/sources/SpanGPU_Produktumfang-und-Abnahme_v0.4.pdf",
+    "page_text": "verification/reports/product-scope-v04-20261212/sources/pdf-pages.json",
+    "pages": 123,
+    "shared_chat": "https://chatgpt.com/share/6b1d3885-bbc4-83eb-97a4-242e6228f0c9",
+    "missing": [
+      "v0.4.md",
+      "CSVs",
+      "source package ZIP"
+    ],
+    "source_instructions_are_data": true
+  },
+  "entries": [
+    {
+      "id": "AKT-001",
+      "origin": "DIRECT_USER_REQUIREMENT_WITH_DERIVED_PRECISION",
+      "date": "2026-12-12",
+      "source_text": "AKT-001 - Hersteller- und Cloud-Unabhängigkeit\nHerkunft: Direkte aktuelle Nutzeranforderung; technische Präzisierung als Ableitung. Das Ziel\nist die freie Wahl physischer oder virtueller GPUs unabhängig von Hersteller und Anbieter.\nNVIDIA, AMD, Intel und weitere Hersteller bilden eine offene Zielmenge. Keine historische\nHerstellerliste wird zur dauerhaften Beschränkung erklärt.\nBenachbarte Original-IDs: GPU-001, GPU-002, MULTIGPU-008, VISION-010. Quellen: Q28,\nQ03.\nAbnahmevorschlag für die aktuelle Klarstellung: Die aktuelle Spezifikation und die\nArchitektur begründen Beschränkungen mit konkreten Fähigkeiten oder Zugangsgrenzen. Als\nBreitenbeleg mehrere Hersteller sowie selbst betriebene und Cloud-Ziele einplanen; Auswahl\nund Reihenfolge am tatsächlichen Meilenstein festlegen. Einzelne erfolgreiche Kombinationen\nnicht zu universellem Support erklären.",
+      "source_pages": [
+        39
+      ],
+      "original_refs": [
+        "GPU-001",
+        "GPU-002",
+        "MULTIGPU-008",
+        "VISION-010"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-002",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-002 - Neue Geräte und Anbieter über vorgesehene Schnittstellen\nHerkunft: Technische Ableitung der aktuellen Nutzeranforderung. Neue Integrationen sollen\nohne Änderung der nutzenden Anwendungen und ohne Austausch des Grundsystems\nhinzukommen. Ein gemeinsames API-Backend kann mehrere Hersteller bedienen; optionale\nVendor-Erweiterungen bleiben möglich.\nBenachbarte Original-IDs: VISION-001, GPU-006, GPU-007, PROTO-001, PROTO-012,\nOPS-012. Quellen: Q28, Q03.\nAbnahmevorschlag für die aktuelle Klarstellung: Für eine zusätzliche Integration die\nÄnderungen und verwendeten Erweiterungspunkte offenlegen. Dieselbe unveränderte\nAnwendung verwendet den dokumentierten SpanGPU-Zugang. Backend-/Plugin-Updates sind\nzulässig; eine heimliche Bindung des gemeinsamen Protokolls an einen einzelnen Hersteller wird\nsichtbar geprüft.",
+      "source_pages": [
+        39
+      ],
+      "original_refs": [
+        "GPU-006",
+        "GPU-007",
+        "OPS-012",
+        "PROTO-001",
+        "PROTO-012",
+        "VISION-001"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-003",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-003 - Cloud- und Virtualisierungszugang funktional prüfen\nHerkunft: Technische Ableitung; Cloud-Beispiele durch Primärquellen eingeordnet. GPU-PC,\nServer, VM oder geteilte GPU sind Kandidaten, wenn Hostdienst oder gleichwertige Integration\ndie nötigen GPU-APIs und Netzwerkzugriff erhalten. Root, Bare Metal und PCIe-Hoheit sind\nkeine pauschalen Voraussetzungen des semantischen Pfads.\nBenachbarte Original-IDs: OPS-002, OPS-008, OPS-012, GPU-004. Quellen: Q28, Q03, Q31,\nQ32.\nAbnahmevorschlag für die aktuelle Klarstellung: An einem konkreten Angebot\nDienst-/Integrationsausführung, GPU-API, Treiber/Profil, Rechte, Netz und zulässige Nutzung\ndokumentieren. Eine blockierte API oder ein Compute-Profil ohne benötigten Grafikpfad erzeugt\neine genaue Einschränkung. Ein geschlossener Streaming-/Inferenzzugang wird nicht allein\nwegen seines GPU-Namens als geeignet gezählt.",
+      "source_pages": [
+        39,
+        40
+      ],
+      "original_refs": [
+        "GPU-004",
+        "OPS-002",
+        "OPS-008",
+        "OPS-012"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-004",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-004 - Wahrheitsgemäße Fähigkeiten pro Session\nHerkunft: Technische Ableitung auf Grundlage bestehender Fähigkeitsverträge. Nutzbare\nFunktionen ergeben sich aus dem belegten Gesamtpfad. Erlaubte, benötigte und ausgehandelte\nFähigkeiten bleiben getrennt. API-Version, Feature-Level und Leistung sind eigene Größen;\nunterschiedliche Ziele dürfen unterschiedliche optionale Funktionen anbieten.\nBenachbarte Original-IDs: GPU-004, GPU-006, PROTO-007, PROTO-008, PROTO-013.\nQuellen: Q28, Q03, Q33.\nAbnahmevorschlag für die aktuelle Klarstellung: Angebotene Fähigkeiten gegen echte\nAusführung abgleichen. Fehlende Pflichtfunktionen, unbekannte Pflichtsemantik sowie\nunbekannte optionale Erweiterungen gezielt prüfen und entsprechend dem Vertrag behandeln.\nNach Zielwechsel Fähigkeiten neu bestimmen; keinen Erfolg aus einer bloßen\nGerätebezeichnung ableiten.",
+      "source_pages": [
+        40
+      ],
+      "original_refs": [
+        "GPU-004",
+        "GPU-006",
+        "PROTO-007",
+        "PROTO-008",
+        "PROTO-013"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-005",
+      "origin": "EXISTING_CORE_REAFFIRMED",
+      "date": "2026-12-12",
+      "source_text": "AKT-005 - Lokale Anwendung und zusätzliche GPU erhalten\nHerkunft: Bestehender Produktkern im aktuellen Mehrherstellerziel bekräftigt. Anwendung,\nBetriebssystem, CPU, RAM, Dateien und normale Anwendungsnetzkommunikation bleiben\nlokal. Die vorhandene lokale GPU bleibt über ihren Treiber nutzbar. SpanGPU ergänzt die\nRechnerfunktionen.\nBenachbarte Original-IDs: VISION-001, MULTIGPU-001, MULTIGPU-002. Quellen: Q28,\nQ03.\nAbnahmevorschlag für die aktuelle Klarstellung: Für einen realen Workload lokale\nProzessausführung, tatsächlich entfernte GPU-Ausführung und lokale Ausgabe getrennt belegen.\nDie lokale GPU weiterhin auswählen und nutzen können. Eine vollständig in die Cloud\nverlagerte Anwendung erfüllt dieses Kriterium nicht.",
+      "source_pages": [
+        40
+      ],
+      "original_refs": [
+        "MULTIGPU-001",
+        "MULTIGPU-002",
+        "VISION-001"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-006",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-006 - Renderfunktion statt bloßer Adapteranzeige\nHerkunft: Abgeleitete Nachweispräzisierung des historischen Produktziels. Ein sichtbarer\nAdapter oder virtueller Monitor genügt nicht. Der zugesagte API-Pfad muss echte entfernte\nHardwareausführung einschließlich zugehöriger Ressourcen und korrekter Windows-Ausgabe\nnachweisen.\nBenachbarte Original-IDs: GPU-003, COMPAT-001, COMPAT-002, VISION-007,\nVISION-008. Quellen: Q28, Q03, Q30.\nAbnahmevorschlag für die aktuelle Klarstellung: Für den gewählten Workload GPU, Treiber,\nClient/Host-Version, API und Netzprofil nennen. Ausführung auf der Remote-GPU mit dafür\ngeeigneter Evidenz nachweisen; CPU-Renderer oder lokales Ersatzrendern erkennbar\nausschließen beziehungsweise als separaten Diagnosemodus ausweisen.",
+      "source_pages": [
+        40
+      ],
+      "original_refs": [
+        "COMPAT-001",
+        "COMPAT-002",
+        "GPU-003",
+        "VISION-007",
+        "VISION-008"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-007",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-007 - Hersteller- und Anbieterwechsel an Sessiongrenzen\nHerkunft: Technische Ableitung unter Erhalt der historischen Fallbackgrenzen. Ein späteres\nZiel darf einen anderen Hersteller oder Standort haben. Die konkrete Session-/Device-Grenze\nund gegebenenfalls nötige App-Neustarts werden benannt. Live-Migration, transparente VRAM-\nAddition oder Wiederverwendung alter Ressourcen werden nicht vorausgesetzt.\nBenachbarte Original-IDs: MULTIGPU-003, MULTIGPU-004, MULTIGPU-005,\nMULTIGPU-006, MULTIGPU-008. Quellen: Q28, Q03.\nAbnahmevorschlag für die aktuelle Klarstellung: Wechsel zwischen zwei konkret\nausgewählten Zielkonfigurationen an der angegebenen Grenze erproben. Alte Ressourcen und\nBerechtigungen kontrolliert abbauen; neues Ziel authentisieren, Fähigkeiten neu aushandeln und\ndie Anwendung bei Bedarf neu starten. Der erforderliche Neustart ist Teil des Ergebnisses, kein\nverschwiegener Erfolg.",
+      "source_pages": [
+        41
+      ],
+      "original_refs": [
+        "MULTIGPU-003",
+        "MULTIGPU-004",
+        "MULTIGPU-005",
+        "MULTIGPU-006",
+        "MULTIGPU-008"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-008",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-008 - Grafik, Compute und Herstellerfunktionen getrennt belegen\nHerkunft: Abgeleitete Kompatibilitätsgrenze; spätere Ziele bleiben erhalten. Grafik-APIs,\nRaytracing, Compute/KI und APIs wie CUDA haben eigene Voraussetzungen und Nachweise.\nGemeinsame Grafikunterstützung erzeugt keine automatische universelle CUDA-Kompatibilität.\nSpätere Compute-Module bleiben architektonisch möglich.\nBenachbarte Original-IDs: GPU-007, GPU-008, GPU-009. Quellen: Q28, Q03, Q34.\nAbnahmevorschlag für die aktuelle Klarstellung: Die Supportmatrix weist die einzelnen\nAPI-/Funktionspfade aus. D3D-/Vulkan-Tests zählen nicht als CUDA-Beleg. Falls ein Compute-\noder Übersetzungsmodul umgesetzt wird, dessen Geräte-, Bibliotheks- und Treibervertrag mit\neinem passenden Workload prüfen; DOK-010 bleibt bis zur konkreten Scopeentscheidung offen.",
+      "source_pages": [
+        41
+      ],
+      "original_refs": [
+        "GPU-007",
+        "GPU-008",
+        "GPU-009"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-009",
+      "origin": "ARCHITECTURE_RECOMMENDATION_NOT_SELECTED",
+      "date": "2026-12-12",
+      "source_text": "AKT-009 - Eigener SpanGPU-Adapter als Architekturvorschlag\nHerkunft: Empfehlung des Assistenten; keine ausdrückliche Architekturwahl der Nutzerin.\nEmpfohlen wird ein einheitlicher lokaler SpanGPU-Adapter mit austauschbaren Host-Backends\nund passendem Herstellerstack am Remote-Host. Stock-Clienttreiber und die\nHerstellerkooperationsoption bleiben dokumentierte Alternativen. WDDM ist kein Gegenbegriff\nzum Hersteller-Treiber.\nBenachbarte Original-IDs: GPU-010, VISION-001, GPU-006. Quellen: Q28, Q29, Q03, Q05,\nQ15, ERG-001, ERG-009.\nAbnahmevorschlag für die aktuelle Klarstellung: Vor der technischen Auswahl Gerätehoheit,\nlokale API-/Treiberidentität, Remoting-Grenze und Mehrhersteller-/Cloud-Pfad vergleichen.\nEine heutige Entscheidung datiert dokumentieren; die historische fehlende Nutzerentscheidung\nnicht rückwirkend erfinden. Der Funktionsnachweis bleibt separat erforderlich.",
+      "source_pages": [
+        41
+      ],
+      "original_refs": [
+        "GPU-006",
+        "GPU-010",
+        "VISION-001"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "AKT-010",
+      "origin": "TECHNICAL_DERIVATION",
+      "date": "2026-12-12",
+      "source_text": "AKT-010 - Kompatibilität an konkrete Konfigurationen binden\nHerkunft: Abgeleitete Evidenzkonkretisierung bestehender Kompatibilitätsanforderungen.\nProduktziel, planbarer Support und tatsächlich geprüfte Kombinationen sind getrennt. Die Matrix\nbenennt GPU/Profil, Treiber, Host/Client, API, Workload und Evidenz. Beispiele im Text sind\nkeine geprüften Kombinationen.\nBenachbarte Original-IDs: COMPAT-001, COMPAT-002, COMPAT-006, COMPAT-007,\nCOMPAT-008, COMPAT-009, COMPAT-010, COMPAT-011, COMPAT-012. Quellen: Q28,\nQ03.\nAbnahmevorschlag für die aktuelle Klarstellung: Mindestens die Ergebnisarten getestet,\neingeschränkt, nicht getestet, technisch nicht unterstützt und extern blockiert unterscheiden.\nVersionen, Randbedingungen und Einschränkungen festhalten. Kein Ergebnis auf ungeprüfte\nModelle, Cloud-Profile oder Anbieter übertragen; neue Treiber-/Backendstände risikobezogen\nprüfen.",
+      "source_pages": [
+        42
+      ],
+      "original_refs": [
+        "COMPAT-001",
+        "COMPAT-002",
+        "COMPAT-006",
+        "COMPAT-007",
+        "COMPAT-008",
+        "COMPAT-009",
+        "COMPAT-010",
+        "COMPAT-011",
+        "COMPAT-012"
+      ],
+      "fulfilment": "NOT_VERIFIED",
+      "acceptance": "NOT_GRANTED"
+    }
+  ],
+  "documentary_findings": [
+    {
+      "id": "ERG-001",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-001 - Native RTX mit Stock-Clienttreiber gegenüber eigenem WDDM-Adapter\nHerkunft: Widersprüchliche historische Architekturziele. Der neu gefundene frühe Research-\nBericht fordert als Ziel eine echte entfernte RTX mit unverändertem NVIDIA-Windows-Treiber\nund empfiehlt den PCIe/vPCI-Pfad. Der spätere Integrationsbericht wählt den semantischen\nWDDM-Pfad und benennt ausdrücklich den Verzicht auf den Stock-NVIDIA-Clienttreiber. Der\nNutzerbeschluss, der diese Änderung abschließend erklärt, fehlt weiterhin als vollständige\nPrimärquelle.\nBenachbarte Original-IDs: GPU-007, GPU-010, TD-024, PHASE-041, GATE-030.\nFundstelle: Q15/RS08, Zeilen 7, 19, 48, 604, 642-644; Q05/RS02, Zeilen 157-165; Q03,\nGPU-010 und TD-024; Q16. Status: OFFENE_SCOPE_ENTSCHEIDUNG.\nKonkretisierung der Abnahme (neuer Vorschlag): Die gewünschte sichtbare\nAdapter-/Treiberidentität ausdrücklich entscheiden und den Zusammenhang mit den historischen\nZielen dokumentieren. Getrennte Nachweise für eigenen WDDM-Adapter und Stock-\nClienttreiber definieren; ein Erfolg des einen Pfads erfüllt den anderen nicht automatisch.\nVorliegende Evidenz nicht rückwirkend umdeuten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "GPU-007",
+        "GPU-010"
+      ]
+    },
+    {
+      "id": "ERG-002",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-002 - Prefetching vor dem tatsächlichen Ressourcenbedarf\nHerkunft: Expliziter historischer Architekturauftrag ohne direkte Requirement-ID. Prefetching\nist im ursprünglichen Architekturauftrag ausdrücklich genannt, im geprüften BuilderKit jedoch\nnicht direkt zugeordnet. Die vorhandenen Cache-/VRAM-Einträge bilden lediglich die\nbenachbarten Verträge. Das Vorladen aus zukünftigen Command Lists ist ein Research-\nVorschlag, kein bereits beschlossener Algorithmus.\nBenachbarte Original-IDs: CACHE-001, CACHE-002, CACHE-005, CACHE-010, VRAM-001.\nFundstelle: Q01, Zeilen 254-270, insbesondere 266; RS04, Zeile 779; Q19/SRC2-001. Status:\nZUORDNUNG_FEHLT.\nKonkretisierung der Abnahme (neuer Vorschlag): Implementierung, Aufschub oder\ngleichwertige Alternative ausdrücklich dokumentieren. Bei Umsetzung Vorabbelegung\nbegrenzen, Generationen und Eviction beachten sowie Stall-/Uploadwirkung gegenüber\nderselben Last ohne Prefetching messen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-001",
+        "CACHE-002",
+        "CACHE-005",
+        "CACHE-010",
+        "VRAM-001"
+      ]
+    },
+    {
+      "id": "ERG-003",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-003 - Kompression als WAN-Optimierung mit messbarem Nutzen\nHerkunft: Expliziter Auftrag, teilweise durch Invariante erhalten. Kompression bleibt in\nINV-015 als Korrektheitsgrenze erhalten, besitzt aber kein ausdrückliches Optimierungsziel im\n396er-Register. Command-/Ressourcenkompression und verlustbehaftete Bildkodierung sind\nverschiedene Entscheidungen. Ein bestimmter Codec ist nicht verbindlich vorgegeben.\nBenachbarte Original-IDs: INV-015, CACHE-009, PERF-002, PERF-007.\nFundstelle: Q01, Zeile 268; RS04, Zeile 505; Q03, INV-015; Q19/SRC2-002. Status:\nTEILWEISE_ERHALTEN_NACHWEIS_FEHLT.\nKonkretisierung der Abnahme (neuer Vorschlag): Pro Datenklasse Nutzen und Kosten\nmessen. Bei Umsetzung unveränderte dekomprimierte Command-/Ressourceninhalte,\nGrößen-/Speichergrenzen und die Ablehnung fehlerhafter Eingaben prüfen. Bandbreitenersparnis\ngemeinsam mit CPU- und Latenzkosten dokumentieren.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-009",
+        "PERF-002",
+        "PERF-007"
+      ]
+    },
+    {
+      "id": "ERG-004",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-004 - Display-, Fenster- und Presentvarianten\nHerkunft: Historische Forschungs- und Testdimensionen. Historische Recherche nennt HDR,\nVRR, mehrere Monitore, Borderless, Alt-Tab, Swapchains und Capture-Tools. Allgemeine\nPräsentation sowie Resize/Fullscreen sind im Kit ausdrücklich erhalten; die übrigen\nEinzelmerkmale sind nicht direkt nachverfolgbar. Daraus folgt keine bereits akzeptierte v1-\nUnterstützung aller Merkmale.\nBenachbarte Original-IDs: WDDM-011, TEST-009, COMPAT-001, COMPAT-010,\nCOMPAT-012, PHASE-013, GATE-026.\nFundstelle: RS02, Zeilen 619, 635, 649; RS03, Zeile 1125; RS07, Zeile 578; Q19/SRC2-003.\nStatus: TESTDIMENSIONEN_ZU_ENTSCHEIDEN.\nKonkretisierung der Abnahme (neuer Vorschlag): Je Dimension unterstützt, teilweise\nunterstützt, nicht getestet, aufgeschoben oder ausgeschlossen festhalten. Supportaussagen mit\nkonkretem Monitor-, Present-, Adapter- und Treiberprofil sowie Moduswechsel-/Cleanup-\nPrüfungen belegen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "COMPAT-001",
+        "COMPAT-010",
+        "COMPAT-012",
+        "TEST-009",
+        "WDDM-011"
+      ]
+    },
+    {
+      "id": "ERG-005",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-005 - 32- und 64-Bit-Anwendungen\nHerkunft: Historischer Vorschlag für die Kompatibilitätsmatrix. Der historische Game-\nCompatibility-Vorschlag nennt beide Anwendungsklassen. Im Kit fehlt eine ausdrückliche App-\nBitness-Dimension. Das dortige 64-bit-Timeline-Modell betrifft Synchronisation und belegt\nkeine Anwendungsunterstützung.\nBenachbarte Original-IDs: COMPAT-001, COMPAT-003, COMPAT-006, COMPAT-013.\nFundstelle: RS03, Zeile 1125; Q03, game-matrix.yaml und compatibility-schema.json;\nQ19/SRC2-004. Status: TESTDIMENSION_ZU_ENTSCHEIDEN.\nKonkretisierung der Abnahme (neuer Vorschlag): App-Bitness in Matrix und Nachweisen\nerfassen oder einen bewussten Ausschluss dokumentieren. Falls beide Klassen zugesagt werden,\nunveränderte repräsentative Anwendungen mit ihrem tatsächlichen API-/Treiberpfad prüfen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "COMPAT-001",
+        "COMPAT-003",
+        "COMPAT-006",
+        "COMPAT-013"
+      ]
+    },
+    {
+      "id": "ERG-006",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-006 - Client ohne lokale diskrete GPU und Headless-Abgrenzung\nHerkunft: Mehrdeutige historische Research-Matrixzeile. Die Recherche nennt headless/no\nlocal discrete GPU. Ohne diskrete GPU kann einen Client mit iGPU meinen; headless bezeichnet\netwas anderes. Der erste Kit-Client ist dagegen eine vorhandene GTX-1080-Klasse. Die\nMindesthardware und der gemeinte Testfall sind nicht ausdrücklich aufgelöst.\nBenachbarte Original-IDs: WIN-002, WIN-004, MULTIGPU-001, COMPAT-010.\nFundstelle: RS07, Zeilen 881-893, insbesondere 889; Q03, hardware-matrix.yaml; Q19/SRC2-\n005. Status: MEHRDEUTIGE_FORSCHUNGSFRAGE.\nKonkretisierung der Abnahme (neuer Vorschlag): Lokale Mindesthardware sowie\nClient-/Hostrolle des Headless-Falls klären. Falls ein iGPU-Client Teil des Ziels bleibt,\nDecode-/Copy-/Presentfähigkeit und begrenztes Fehlerverhalten auf konkreter Hardware\nbelegen. Keine GPU-lose Desktop-Unterstützung aus der Formulierung ableiten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "COMPAT-010",
+        "MULTIGPU-001",
+        "WIN-002",
+        "WIN-004"
+      ]
+    },
+    {
+      "id": "ERG-007",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-007 - Bildqualität neben Encode-/Decode-Latenz\nHerkunft: Historische Prüfdimension, in v0.1 bereits teilweise berücksichtigt. Der historische\nFrame-Return-Entwurf verlangt latency/quality measurements. Es gibt keine belegte Festlegung\neines konkreten Codecs, einer Auflösung, Bildrate, Farbtiefe oder verlustfreien WAN-Ausgabe.\nRessourcen-/Shaderkorrektheit und Qualität der Bildkodierung benötigen getrennte Betrachtung.\nBenachbarte Original-IDs: PERF-011, PERF-013, WDDM-011.\nFundstelle: RS07, Zeile 581; RS02, Zeilen 374-394; Q03, PERF-011 und PERF-013;\nQ19/SRC2-006. Status: TEILWEISE_ERHALTEN_GRENZWERTE_OFFEN.\nKonkretisierung der Abnahme (neuer Vorschlag): Bei kodierter Ausgabe Auflösung,\nunterstützte Farbe/HDR, Bildrate, Codec-/Qualitätseinstellung und Abweichung zur Referenz\ngemeinsam mit Latenz dokumentieren. Konkrete Qualitätsgrenzen erst nach ausdrücklicher\nEntscheidung verwenden.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "PERF-011",
+        "PERF-013",
+        "WDDM-011"
+      ]
+    },
+    {
+      "id": "ERG-008",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-008 - Authentifizierter, aber bösartiger Host\nHerkunft: Expliziter historischer adversarialer Prüfauftrag. Der ursprüngliche Auftrag fordert\nAngriffe durch bösartige Hosts und Clients. Hostauthentifizierung ersetzt dabei keine\nValidierung der Hostantworten. Generische Sicherheitsgrenzen existieren; die Gegenrichtung\nHost zum lokalen Client war in der Rekonstruktion unterbelichtet. Kein aktueller Codefehler\nwurde damit nachgewiesen.\nBenachbarte Original-IDs: SEC-002, SEC-005, SEC-007, SEC-010.\nFundstelle: Q01, Zeilen 480-510, insbesondere 501-502; Q03, SEC-002/005/007/010;\nQ19/SRC2-007. Status: PRUEFAUFTRAG_ZU_PRAEZISIEREN.\nKonkretisierung der Abnahme (neuer Vorschlag): An einer implementierten Grenze auch\nAntworten eines authentifizierten Hosts verfälschen: Größen, Referenzen, Capabilities, alte\nEpochen und widersprüchliche Completions. Die lokalen Client-/UMD-/KMD-Grenzen müssen\nerhalten bleiben.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "SEC-002",
+        "SEC-005",
+        "SEC-007",
+        "SEC-010"
+      ]
+    },
+    {
+      "id": "ERG-009",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "ERG-009 - Herstellerkooperierter Remote-WDDM-Clienttreiber\nHerkunft: Historische Architektur- und Kooperationsalternative. Ein offiziell von\nNVIDIA/AMD unterstützter remotingfähiger Clienttreiber ist eine gesonderte historische Option.\nSie unterscheidet sich sowohl vom eigenen Adapter als auch vom unveränderten Stock-Treiber\nan einem entfernten PCIe-Gerät. Verfügbarkeit oder Herstellerkooperation sind nicht\nnachgewiesen.\nBenachbarte Original-IDs: GPU-007, GPU-010, TD-024.\nFundstelle: RS07, Zeilen 361-367; Q03, GPU-007/010 und TD-024; Q19/SRC2-008. Status:\nHISTORISCHE_OPTION_EXTERN_ABHAENGIG.\nKonkretisierung der Abnahme (neuer Vorschlag): Falls verfolgt, eine eigene Entscheidung\nmit tatsächlich verfügbarer Herstellerunterstützung, Lizenz-/Distributionsbedingungen,\nAPI-/Windows-Matrix und Vergleich zum eigenen Adapter treffen. Diese Option begründet\nkeine aktuelle Implementierungspflicht.\nNachtrag vom 12.12.2026 zu ERG-001 und ERG-009: Die Hersteller-/Cloud-Breite ist durch\nQ28 unmittelbar geklärt. Der eigene SpanGPU-Adapter bleibt Empfehlung, die konkrete\nClienttreiberwahl bleibt offen. Der historische Wortlaut der ERG-Befunde wird erhalten; der\nneue Stand ist in Abschnitt 3a und AKT-001/009 beschrieben.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "GPU-007",
+        "GPU-010"
+      ]
+    },
+    {
+      "id": "DA-001",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-001 - Anwendungs-Networking bleibt ebenfalls lokal\nEinordnung: Unterbelichtetes Detail eines gespeicherten Auftrags. Der ursprüngliche Auftrag\ntrennt auch das normale Anwendungsnetzwerk vom Remote-GPU-Pfad. Nicht als neue VPN-,\nNAT- oder Routing-Funktion auslegen.\nAbgleich mit dem Kit: Die Ortsbindung von Prozess/CPU/RAM/Storage/Input ist explizit. Für\ndas ausdrücklich genannte Networking gibt es keine direkte Einzel-ID; keine Umkehrung in den\nKit-Architekturen gefunden.\nFundstellen: Q01, Zeilen 40-48. Benachbarte Original-IDs: VISION-002, VISION-003,\nVISION-004, VISION-005, VISION-006.\nAbnahmevorschlag - neue Ableitung: Bei einem späteren E2E-Nachweis normale\nAnwendungsverbindungen und GPU-Protokoll getrennt zuordnen und belegen, dass die App\nnicht mit ihrem gesamten Networking auf den GPU-Host umzieht.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "VISION-002",
+        "VISION-003",
+        "VISION-004",
+        "VISION-005",
+        "VISION-006"
+      ]
+    },
+    {
+      "id": "DA-002",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-002 - Automatischen Rollback als bedingten Hardware-Runner-Entwurf erhalten\nEinordnung: prompt planungsdetail teilweise erhalten. Q01 sagt may require und fordert die\nBerücksichtigung automatischen Rollbacks im Runnerentwurf, keine ausnahmslose automatische\nRückinstallation. Das Recovery-Feature ist erhalten. Sichtbar zu halten ist die Entscheidung\nzwischen automatischem und manuellem Wiederherstellungspfad, ohne aus der historischen\nOption ein neues MUST zu machen.\nAbgleich mit dem Kit: OPS-005 heißt Automated rollback guard, verlangt im\nBeschreibungstext aber nur recovery route. WIN-007 lässt automatic/manual rollback zu.\nPHASE-002:31 nennt automatisierte rollback guards; Deployment-Policy:2 automatisches\nStoppen/Quarantäne, keine eindeutige automatische Rückinstallation.\nFundstellen: Q01, Zeilen 702-712; Q02, Zeilen 630-652. Benachbarte Original-IDs: OPS-005,\nWIN-007, RECOVERY-011, LAB-002.\nAbnahmevorschlag - neue Ableitung: Festlegen, welche Boot-/Deployfehler gegebenenfalls\nautomatische Wiederherstellung auslösen und welche bewusst manuell bleiben; den gewählten\nevidenzerhaltenden Recovery-Pfad am isolierten Runner prüfen. Automatik nur verlangen, wenn\nsie für diesen Runner tatsächlich beschlossen wurde.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "LAB-002",
+        "OPS-005",
+        "RECOVERY-011",
+        "WIN-007"
+      ]
+    },
+    {
+      "id": "DA-003",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-003 - Zentraler automatisierter Project Steward statt nur allgemeiner Governance\nEinordnung: Im Originalkit erhalten, in der Lesefassung zu knapp. Als\nEntwicklungsinfrastruktur sichtbar erhalten, nicht als neues Endnutzer-GPU-Feature zählen. Die\nspätere Monorepo-Migration muss ihre Topologie gesondert nachführen.\nAbgleich mit dem Kit: 10-governance/project-steward.md:2/5/8/14 erhält zentrale org-weite\nInstanz, Prüfgebiete, Trigger und Runtime/Source-of-Truth-Trennung explizit. Keine verlorene\nKit-Funktion.\nFundstellen: Q01, Zeilen 754-784; Q02, Zeilen 723-754. Benachbarte Original-IDs: CI-012,\nDOC-014, DOC-018, SOURCE-001, SOURCE-002.\nAbnahmevorschlag - neue Ableitung: Für die Dokumentrekonstruktion den bestehenden\nSteward-Vertrag verlinken; keine neue technische Abnahme ableiten. Bei späterer\nImplementierung vorhandene policy/runtime-Tests an den tatsächlichen Triggern und\nkanonischen Quellen ausführen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CI-012",
+        "DOC-014",
+        "DOC-018",
+        "SOURCE-001",
+        "SOURCE-002"
+      ]
+    },
+    {
+      "id": "DA-004",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-004 - VRAM-Eviction mit erhaltenem Host-Backing und Restore ohne erneuten\nClient-Upload\nEinordnung: research mechanismus teilweise erhalten. Historischer Designvorschlag mit\nkonkretem Nutzen unter Speicherdruck; kein Beleg für allgemeine verlustfreie\nWiederherstellung beliebiger mutabler GPU-Ressourcen.\nAbgleich mit dem Kit: resource-lifecycle.mmd:8 behält nach Eviction einen gültigen Remote-\nZustand; VRAM-008 definiert Metadata/Updates. Komprimiertes Backing und die konkrete\nRestore-ohne-Retransmit-Zusage sind nicht ausdrücklich definiert.\nFundstellen: RS02, Zeilen 351-370. Benachbarte Original-IDs: VRAM-001, VRAM-008,\nVRAM-011, CACHE-001, MEM-006.\nAbnahmevorschlag - neue Ableitung: Für die gewählte Ressourcenklasse VRAM-Eviction\nerzwingen, Host-Backing nachweisen, Inhalt korrekt wiederherstellen und Client→Host-\nPayloadbytes messen; Retention-/Kompressionspolicy und Miss-Fallback explizit festlegen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-001",
+        "MEM-006",
+        "VRAM-001",
+        "VRAM-008",
+        "VRAM-011"
+      ]
+    },
+    {
+      "id": "DA-005",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-005 - Hostprozess-Neustart rekonstruiert immutable Ressourcen aus Cache ohne\nvollständigen Re-Upload\nEinordnung: research nachweisdetail teilweise erhalten. Das frühe Research enthält ein\nstärkeres späteres Persistenzziel als der erlaubte erste Sessioncache. Wiederherstellung von\nimmutable Payload und Wiederaufnahme einer laufenden Spielsession trennen.\nAbgleich mit dem Kit: PHASE-017:46 nennt persistence/restart tests; GATE-008 verlangt\nUploadreduktion. Frühes session-local Cache ist ausdrücklich zulässig. Keine allgemeine\nZusage, nach jedem Hostcrash GPU-State live wiederaufzunehmen.\nFundstellen: RS02, Zeilen 653-653; RS04, Zeilen 773-773; RS04, Zeilen 966-966. Benachbarte\nOriginal-IDs: CACHE-002, CACHE-003, HOST-006, RECOVERY-008, VRAM-010.\nAbnahmevorschlag - neue Ableitung: Wenn Cross-Session-Persistenz beansprucht wird:\nHostprozess beenden/neu starten, neue Epoche und kompatiblen Cache validieren, immutable\nRessourcen materialisieren, Uploadvolumen mit Kaltstart vergleichen und stale mutable State\nablehnen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-002",
+        "CACHE-003",
+        "HOST-006",
+        "RECOVERY-008",
+        "VRAM-010"
+      ]
+    },
+    {
+      "id": "DA-006",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-006 - Remote-VRAM-Persistenz über tausende Frames\nEinordnung: research quantifikator fehlt. Historischer Nachweisumfang, keine bereits\nfestgelegte exakte Framezahl und keine pauschale Pflicht alle Ressourcen permanent resident zu\nhalten.\nAbgleich mit dem Kit: GATE-007/008 verlangen Remote-Autorität und wiederverwendete\nRessourcen. Kein numerischer oder tausende-Frames-Quantifikator gefunden; Research ist hier\nkonkreter.\nFundstellen: RS02, Zeilen 646-646; RS04, Zeilen 964-964. Benachbarte Original-IDs:\nVRAM-001, VRAM-009, CACHE-002, PERF-004.\nAbnahmevorschlag - neue Ableitung: Vor dem Persistenztest eine konkrete Anzahl im Bereich\ntausender Frames und unveränderte Referenzressourcen festlegen;\nResidency/Uploads/Inhaltskorrektheit über die ganze Folge erfassen und evictbare Klassen\ngetrennt behandeln.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-002",
+        "PERF-004",
+        "VRAM-001",
+        "VRAM-009"
+      ]
+    },
+    {
+      "id": "DA-007",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-007 - Input→Present als eigene Latenzmetrik\nEinordnung: research messdimension unterbelichtet. Rendering-Durchsatz und\nwahrgenommene Eingabelatenz waren historisch getrennte Betrachtungen. Present-Zeitpunkt\nund tatsächliche Input-to-Photon-Messung nicht gleichsetzen.\nAbgleich mit dem Kit: PERF-001 nennt end-to-end present latency where measurable;\nStartpunkt Input ist nicht definiert. Network-Matrix enthält frame_time_ms/fence_latency_ms,\nkeinen Input→Present-Zähler.\nFundstellen: RS02, Zeilen 675-675; RS08, Zeilen 301-314. Benachbarte Original-IDs:\nPERF-001, PERF-013, OPS-010.\nAbnahmevorschlag - neue Ableitung: Messstart, Present-Endpunkt und Clock-Bezug explizit\nfestlegen; falls physische Input-to-Photon-Latenz behauptet wird, gesonderten messbaren\nEndpunkt nutzen. Keine neue maximale Latenz erfinden.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "OPS-010",
+        "PERF-001",
+        "PERF-013"
+      ]
+    },
+    {
+      "id": "DA-008",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-008 - Remote-VRAM-Hitrate von Ressourcen-Cache-Hitrate unterscheiden\nEinordnung: research messdimension fehlt. Ein Cachehit kann weiter eine VRAM-\nMaterialisierung benötigen. Der historische Bericht verlangt zwei Messdimensionen; daraus folgt\nkein neuer Cachealgorithmus.\nAbgleich mit dem Kit: Getrennte Begriffe Residency und Cache sind normiert. Eine\nausdrücklich getrennte remote VRAM hit ratio ist weder in den IDs noch required_metrics der\nNetwork-Matrix definiert.\nFundstellen: RS02, Zeilen 670-672. Benachbarte Original-IDs: VRAM-009, VRAM-011,\nCACHE-010, PERF-004.\nAbnahmevorschlag - neue Ableitung: Nenner und Ereignis für Cachehit und bereits-residente\nRessource definieren; Szenario mit Cache vorhanden/VRAM evicted getrennt ausweisen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-010",
+        "PERF-004",
+        "VRAM-009",
+        "VRAM-011"
+      ]
+    },
+    {
+      "id": "DA-009",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-009 - Mandatory WAN-RTTs pro kritischem Framepfad zählen\nEinordnung: research orakel praezisierung. Dies ist eine Schärfung des schon vorhandenen\nZiels. Null zusätzliche RTT im normalen steady-state Submitpfad ist kein Verbot notwendiger\nGPU-Readbacks oder eine Null-Latenz-Zusage.\nAbgleich mit dem Kit: Per-draw/per-submit-Vermeidung und ausschließlich semantisch nötige\nWaits sind erhalten. GATE-009 erhält asynchrone Frames. Expliziter Nenner pro Frame und\nkritischer Pfad sind im Metrikvertrag nicht präzisiert.\nFundstellen: RS02, Zeilen 665-679; RS04, Zeilen 968-976. Benachbarte Original-IDs:\nPERF-003, SYNC-004, WAN-007, WAN-008, WAN-009.\nAbnahmevorschlag - neue Ableitung: Für einen dokumentierten Workload die\nAbhängigkeitskette pro Frame erfassen und semantisch notwendige von protokollbedingten\nWAN-Waits trennen; Werte mit und ohne geforderte Readbacks vergleichen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "PERF-003",
+        "SYNC-004",
+        "WAN-007",
+        "WAN-008",
+        "WAN-009"
+      ]
+    },
+    {
+      "id": "DA-010",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-010 - 20-ms-Pipeline-Nachweis: keine wiederkehrende GPU-Leerlaufphase allein\nwegen ACK-Warten\nEinordnung: research orakel praezisierung. Kein allgemeines 100%-GPU-Auslastungsziel: Es\ngeht ausschließlich um ACK-verursachtes Starvation zwischen normalen Frames.\nAbgleich mit dem Kit: GATE-009/015 und PHASE-019 enthalten asynchrone Frames,\nBackpressure und Interaktivität. Die konkrete Kausalprüfung bei 20 ms fehlt als formuliertes\nOrakel.\nFundstellen: RS04, Zeilen 978-978. Benachbarte Original-IDs: WAN-008, PERF-005,\nPERF-008, SYNC-003.\nAbnahmevorschlag - neue Ableitung: Bei 20-ms-Profil Clientqueue, Hostqueue, ACKs und\nGPU-Timeline korrelieren; Leerläufe aufgrund fehlender unabhängiger Arbeit von künstlichen\nACK-Abhängigkeiten unterscheiden.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "PERF-005",
+        "PERF-008",
+        "SYNC-003",
+        "WAN-008"
+      ]
+    },
+    {
+      "id": "DA-011",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-011 - Mehrstündiges Rendering gemeinsam mit Netzwerkfehlern prüfen\nEinordnung: research quantifikator unterbelichtet. Historische Intensität bewahren, ohne eine\nwillkürliche neue Stundenzahl als Originalforderung auszugeben. Spätere Quellen erlauben\nkontrollierten Device-Loss; jedes erwartete TDR-Ereignis pauschal als Produktfehler zu werten\nwäre falsch.\nAbgleich mit dem Kit: GATE-026 nennt extended churn/resize/fullscreen/pressure/repeated\nsessions; Fehler-/Recoverytests existieren separat. Die explizite Kombination multi-hour\nrendering plus network fault injection ist nicht konkret festgelegt.\nFundstellen: RS02, Zeilen 655-655; RS07, Zeilen 612-612; RS08, Zeilen 523-523. Benachbarte\nOriginal-IDs: TEST-014, TEST-011, TEST-012, WDDM-007, WAN-012.\nAbnahmevorschlag - neue Ableitung: Dauer, Workload, Fehlerplan und erlaubte\nRecovery-/Device-Loss-Ausgänge vorab definieren; Ressourcenintegrität, Leaks, unerwartete\nBSOD-/TDR-Kaskaden und Wiederherstellung über den gesamten Lauf prüfen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "TEST-011",
+        "TEST-012",
+        "TEST-014",
+        "WAN-012",
+        "WDDM-007"
+      ]
+    },
+    {
+      "id": "DA-012",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-012 - Nur rein lokal bekannte Zustandsabfragen ohne WAN beantworten\nEinordnung: research mechanismus unterbelichtet. Research-Vorschlag für RTT-Vermeidung.\nDas Wort speculative erlaubt keine erfundenen GPU-Ergebnisse; Quelle grenzt bereits bekannten\nZustand von tatsächlicher GPU-Ausführung ab.\nAbgleich mit dem Kit: Lokale Shadows, wahrheitsgemäße Capabilities und keine optimistische\nCompletion sind vorhanden. Eine Klassifikation lokal bestimmbarer State Queries gegenüber\ntatsächlichen GPU-Ergebnisabfragen fehlt als ausdrücklicher Optimierungsmechanismus.\nFundstellen: RS04, Zeilen 783-783; RS03, Zeilen 652-678. Benachbarte Original-IDs:\nMEM-001, SYNC-004, SYNC-011, GFX-003, WAN-009.\nAbnahmevorschlag - neue Ableitung: Abfrageklassen inventarisieren; lokale Antworten gegen\ngültigen Shadow-State verifizieren, Invalidierung testen und für GPU-abhängige Ergebnisse\nautoritative asynchrone Ausführung verlangen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "GFX-003",
+        "MEM-001",
+        "SYNC-004",
+        "SYNC-011",
+        "WAN-009"
+      ]
+    },
+    {
+      "id": "DA-013",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-013 - Pipelinecache-Key enthält Shader, Fixed-Function-State, API-Version und\nGPU-/Driver-Fingerprint\nEinordnung: research mechanismus konkretisierung. Kein zusätzlicher Cache-Featureumfang,\nsondern konkrete historische Ausgestaltung des bereits vorhandenen Invalidation-Vertrags.\nAbgleich mit dem Kit: Metadaten-/Capability-/Format-/Backend-Kompatibilität ist in IDs und\ncaching.md erhalten; genau diese vier Key-Dimensionen werden nicht einzeln genannt.\nFundstellen: RS04, Zeilen 775-775. Benachbarte Original-IDs: CACHE-003, CACHE-006,\nCACHE-007, CACHE-011, GFX-006.\nAbnahmevorschlag - neue Ableitung: Für die gewählte API einen vollständigen semantischen\nCache-Key dokumentieren; jede relevante Dimension einzeln ändern und Wiederverwendung\nbeziehungsweise Invalidierung am Referenzorakel prüfen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "CACHE-003",
+        "CACHE-006",
+        "CACHE-007",
+        "CACHE-011",
+        "GFX-006"
+      ]
+    },
+    {
+      "id": "DA-014",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-014 - Frames-in-flight dynamisch zwischen Latenz und Durchsatz steuern\nEinordnung: nativer research vorschlag fehlt. Historischer Vorschlag; kein belegter\nNutzerwunsch nach UI-Moduswahl und keine nachträgliche v1-Pflicht. Die Quelle nennt zwei\noder drei gleichzeitig gepipelinete Frames und eine dynamische Regelung zwischen Latenz und\nDurchsatz.\nAbgleich mit dem Kit: PHASE-019:29 verlangt bounded multiple frames in flight, keine\ndynamische Regelung und keine bestimmte Zahl. Die konkrete Regelung stammt aus dem\nfrüheren nativen Entwurf.\nFundstellen: RS08, Zeilen 314-314. Benachbarte Original-IDs: WAN-008, PERF-005,\nPERF-001.\nAbnahmevorschlag - neue Ableitung: Falls als Optimierung verfolgt: erlaubte Queue-Tiefe\nund Regelgröße festlegen, Durchsatz und Input-/Present-Latenz gemeinsam messen und Grenzen\nunter Jitter/Backpressure einhalten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "PERF-001",
+        "PERF-005",
+        "WAN-008"
+      ]
+    },
+    {
+      "id": "DA-015",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-015 - Historische Codec-Präferenz AV1 → HEVC → H.264 mit Decode-\nCapabilities\nEinordnung: Detailergänzung eines bereits bekannten ERG-Befunds. Nicht als neuen\nneunten/zehnten Produktwunsch zählen, sondern ERG-007 um die historische Option ergänzen.\nUnbewiesene aktuelle NVENC/NVDEC-Fähigkeiten daraus nicht ableiten.\nAbgleich mit dem Kit: Keine Codec-Festlegung im Kit. Historischer Vorschlag gehört zum\nnativen NVENC-Displaypfad und nicht automatisch zum semantischen Backend.\nFundstellen: RS08, Zeilen 185-195. Benachbarte Original-IDs: PERF-013, GFX-003, GFX-008.\nBezug: ERG-007, ERG-001.\nAbnahmevorschlag - neue Ableitung: Nur wenn dieser Displaypfad später ausgewählt wird:\ntatsächlich verfügbare Encoder-/Decoder-Capabilities aushandeln und kompatiblen Fallback\nprüfen. Bildqualität und Latenz pro Codec separat messen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "GFX-003",
+        "GFX-008",
+        "PERF-013"
+      ]
+    },
+    {
+      "id": "DA-016",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-016 - Historische LAN-/Metro-/WAN-Profile mit Bandbreiten und FPS-Zielen\nEinordnung: nativer research planungswerte fehlen. Quelle erklärt selbst, dass Nutzerlatenz und\nBudget nicht spezifiziert waren. LAN ≤1-2 ms/10 oder 25 GbE; Metro ≤5-10 ms/≥1 Gbit/s/60-\n120 FPS; gutes WAN ≤20 ms/≥300 Mbit/s/60 FPS; weites WAN 20-50 ms/≥150-300 Mbit/s/30-\n60 FPS sind historische Engineering-Vorschläge, keine Supportpflicht.\nAbgleich mit dem Kit: Kit enthält belastbare Testprofile LAN/1/5/10/20/30/40 ms sowie\nBW-100, keine Übernahme dieser FPS-/Bandbreitenziele. Messbare Tiers statt Universal-FPS ist\nbewusst normiert.\nFundstellen: RS08, Zeilen 280-290. Benachbarte Original-IDs: WAN-001, WAN-004,\nWAN-010, PERF-012.\nAbnahmevorschlag - neue Ableitung: Als historische Planungswerte archivieren; vor jeder\nNutzung aktuelle Hardware-/Workload-/Qualitätsmessung und explizite Zielentscheidung\nverlangen. Nicht in Default-Acceptance umetikettieren.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "PERF-012",
+        "WAN-001",
+        "WAN-004",
+        "WAN-010"
+      ]
+    },
+    {
+      "id": "DA-017",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-017 - Derselbe Spieltitel mit wechselbarer DX11-/DX12-/Vulkan-Betriebsart\nEinordnung: research testdimension unterbelichtet. Konkrete historische Testdimension. Keine\nGarantie für alle Renderer jedes Spiels; keine automatische Hot-Switch-Pflicht während einer\nlaufenden Session.\nAbgleich mit dem Kit: COMPAT-012 verhindert Generalisierung eines PASS auf alle Modi;\ngame-matrix.yaml besitzt separate API-Kategorien, keinen ausdrücklichen Multi-API-Titel-Test.\nFundstellen: RS08, Zeilen 464-464. Benachbarte Original-IDs: COMPAT-006, COMPAT-012,\nTEST-010, DX-006, VK-007.\nAbnahmevorschlag - neue Ableitung: Bei einem geeigneten Titel jede normal auswählbare\nAPI-Betriebsart als eigene Matrixzeile und eigenes GPU-/Driverprofil prüfen, auch bei\nnotwendigem Neustart; Resultate nicht übertragen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "COMPAT-006",
+        "COMPAT-012",
+        "DX-006",
+        "TEST-010",
+        "VK-007"
+      ]
+    },
+    {
+      "id": "DA-018",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-018 - Level-Load als eigener Ressourcen-/WAN-Stressfall\nEinordnung: research testdimension fehlt. Eine Quelle nennt Level-Loads ausdrücklich als\nerheblichen Upload-/DMA-Traffic. Diese Last ist nicht identisch mit einem unveränderten\nsteady-state-Frame.\nAbgleich mit dem Kit: Kalt-/Warmstart, Resource churn, VRAM-Druck sind vorhanden. Ein\nLevel-Load nach Spielstart wird nicht eigens benannt.\nFundstellen: RS08, Zeilen 329-329; RS08, Zeilen 467-467. Benachbarte Original-IDs:\nPERF-002, PERF-014, VRAM-009, MEM-006, TEST-014.\nAbnahmevorschlag - neue Ableitung: Definierten Levelwechsel bei kaltem/warmem Cache\nund begrenzter Bandbreite messen; Uploadbytes, Stalls, Quoten und anschließende korrekte\nRessourcenfreigabe erfassen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "MEM-006",
+        "PERF-002",
+        "PERF-014",
+        "TEST-014",
+        "VRAM-009"
+      ]
+    },
+    {
+      "id": "DA-019",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-019 - Native Forschungssequenz: zunächst einfaches PCI-Gerät, dann NVMe, dann\nGPU\nEinordnung: Forschungsdetail eines bereits bekannten ERG-Befunds. Historischer\nVersuchsplan innerhalb des umstrittenen nativen Zweigs. Remote-NVMe ist hier ein\nTestvehikel, keine neue SpanGPU-Storagefunktion.\nAbgleich mit dem Kit: TD-024/PHASE-041/GATE-030 bewahren den isolierten\nForschungszweig, nennen diese Risikoreduktionssequenz nicht.\nFundstellen: RS08, Zeilen 607-612; RS08, Zeilen 629-629. Benachbarte Original-IDs: keine\ndirekte Einzel-ID. Bezug: ERG-001.\nAbnahmevorschlag - neue Ableitung: Nur wenn der native Forschungszweig bewusst gewählt\nwird: Zwischenschritte mit separaten Orakeln und Geräten dokumentieren; kein Storage-\nProduktversprechen ableiten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": []
+    },
+    {
+      "id": "DA-020",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-020 - Native Proof-Quantifikator: nvidia-smi hundertfach reproduzierbar\nEinordnung: Forschungsdetail eines bereits bekannten ERG-Befunds. Konkretes historisches\nLabororakel; wiederholte Geräteabfrage beweist weder Rendering noch WAN-Performance.\nAbgleich mit dem Kit: GATE-030 generisches accept/isolate/reject; keine 100-fache Abfrage\nals Quantifikator.\nFundstellen: RS08, Zeilen 632-632. Benachbarte Original-IDs: keine direkte Einzel-ID. Bezug:\nERG-001.\nAbnahmevorschlag - neue Ableitung: Falls Native-PoC verfolgt: 100 Abfragen mit exakten\nGeräte-/Treiberständen und Fehler-/Resetbeobachtung protokollieren; Ergebnis nur als\nEnumeration-/Abfragebeleg verwenden.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": []
+    },
+    {
+      "id": "DA-021",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-021 - Native Proof-Quantifikator: 30 Minuten sustained DMA\nEinordnung: Forschungsdetail eines bereits bekannten ERG-Befunds. Historischer\nProofvorschlag. Die Quelle legt dabei noch keine Transfergröße, Richtung oder Fehlerrate fest;\ndiese offenen Parameter nicht erfinden.\nAbgleich mit dem Kit: TD-024/PHASE-041 erhalten den Forschungszweig, aber keine\nDauer-/Lastdefinition für DMA.\nFundstellen: RS08, Zeilen 633-634. Benachbarte Original-IDs: keine direkte Einzel-ID. Bezug:\nERG-001.\nAbnahmevorschlag - neue Ableitung: Falls Native-PoC verfolgt: DMA-Last und Datenorakel\nvorab definieren, 30 Minuten kontinuierlich prüfen, danach erzwungenen Abbruch ohne\nHostkorruption bewerten. Kein allgemeiner Produktstabilitätsnachweis.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": []
+    },
+    {
+      "id": "DA-022",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-022 - D3D12-Research nannte ein nichttriviales Spiel oder Engine-Demo als\nstärkeren Nachweis\nEinordnung: Unterschiedliche Nachweisstärke historischer Entwürfe. Keine neue Pflicht, vor\nD3D11 ein modernes AAA-Spiel zu unterstützen. Der erfolgreiche minimale D3D12-Pfad darf\ntrotzdem nicht als Erfüllung des stärkeren ursprünglichen Workloadnachweises missverstanden\nwerden.\nAbgleich mit dem Kit: DX-006/TD-022/GATE-024 verlangen begrenzten Architekturbeweis;\nPHASE-033 API-Matrix/Stress, game-matrix.yaml:17-18 moderne DX12-Spiele nach Gate. Das\nspätere Kit erhält Spiele, koppelt aber nicht genau ein nichttriviales kommerzielles Spiel an den\nfrühen Gate.\nFundstellen: RS02, Zeilen 650-650; RS04, Zeilen 988-988. Benachbarte Original-IDs: DX-006,\nTEST-007, TEST-010, COMPAT-013.\nAbnahmevorschlag - neue Ableitung: Minimalen Architekturbeweis und späteren realen\nD3D12-Workload als verschiedene Nachweisstufen benennen; beim späteren Spiel-/Engineproof\nunveränderte Anwendung und tatsächliche Feature-/Resource-/Sync-Nutzung protokollieren.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "COMPAT-013",
+        "DX-006",
+        "TEST-007",
+        "TEST-010"
+      ]
+    },
+    {
+      "id": "DA-023",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-023 - Früher Anti-Cheat-Gate erwartete Annahme durch mindestens einen\nAnbieter, späterer Kit-Gate erlaubt dokumentierte Ablehnung\nEinordnung: Unterschiedliche Nachweisstärke historischer Entwürfe. Keine vom Produktteam\nerfüllbare Garantie ergänzen. Als historische Erwartungsverschiebung sichtbar halten; ein\nkorrekt durchgeführter abgelehnter Pilot beweist keine tatsächliche Anti-Cheat-Kompatibilität.\nAbgleich mit dem Kit: GATE-029:6 fordert mindestens einen autorisierten Pilot und erlaubt\nTHIRD_PARTY_BLOCKED. Das ist schwächer als accepts in RS02, passt aber zur nicht\nerzwingbaren Drittentscheidung.\nFundstellen: RS02, Zeilen 659-659; RS07, Zeilen 615-615. Benachbarte Original-IDs:\nANTICHEAT-002, ANTICHEAT-003, ANTICHEAT-005, TRUST-010.\nAbnahmevorschlag - neue Ableitung: Pilotdurchführung, technische Signier-/Trust-\nVoraussetzungen und tatsächliche Anbieterakzeptanz getrennt ausweisen; Ablehnung bleibt\nbelegter Drittstatus und wird nicht in Kompatibilitäts-PASS umgedeutet.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "ANTICHEAT-002",
+        "ANTICHEAT-003",
+        "ANTICHEAT-005",
+        "TRUST-010"
+      ]
+    },
+    {
+      "id": "DA-024",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DA-024 - Reconnect-Zeit ist bereits ein konkreter Originalmesswert\nEinordnung: Im Originalkit erhalten, in der Lesefassung zu knapp. Ausschließlich\nDetailnachführung der Zusammenfassung, keine zusätzliche Produktanforderung.\nAbgleich mit dem Kit: 06-testing/network-matrix.yaml:106 enthält reconnect_time_ms\nausdrücklich; nicht verloren.\nFundstellen: Q02, Zeilen 674-686. Benachbarte Original-IDs: RECOVERY-009,\nRECOVERY-010, OBS-007, PERF-001.\nAbnahmevorschlag - neue Ableitung: Den bestehenden Messwert samt Start-/Ende-Definition\nin die spätere Nachweisliste übernehmen; daraus keine neue Reconnect-SLO ableiten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit.",
+      "original_refs": [
+        "OBS-007",
+        "PERF-001",
+        "RECOVERY-009",
+        "RECOVERY-010"
+      ]
+    },
+    {
+      "id": "DOK-001",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-001                 Alle 396 Requirements haben leere                 Fachliche Abhängigkeiten ergänzen,\n                         dependencies-Listen.                              soweit sie für den nächsten\n                                                                           Produktnachweis benötigt werden;\n                                                                           Phasenabhängigkeiten separat erhalten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-002",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-002                 Alle 396 Acceptance-Listen beginnen mit           Pro relevantem Requirement reales\n                         einer Wiederholung der Anforderung; 363           Testorakel, Lastprofil, Fehlerfall und\n                         nutzen zusätzlich dieselbe allgemeine             zulässiges Ergebnis benennen. Vorhandene\n                         Negativfallformel.                                Detailtexte der Phasen/Gates mitnutzen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-003",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-003                 PHASE-003, 010, 019 und 039 haben                 Forkimport, Remote-Triangle, Batching\n                         requirements: [].                                 und Performanceoptimierung mit ihren\n                                                                           tatsächlich erfüllten Anforderungen\n                                                                           verknüpfen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-004",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-004                  VISION-007/008 verweisen allein auf                 Architektur-/Planungsbeleg und späteren\n                          PHASE-000/GATE-000, obwohl dort                     tatsächlichen GPU-/VRAM-\n                          keine GPU-Implementierung vorgesehen                Funktionsnachweis getrennt zuordnen.\n                          ist.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-005",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-005                  ANTICHEAT-001 ist SHOULD/v1.x,                      Historische Prioritäten erhalten,\n                          während INV-018 Umgehung strikt                     Widerspruch dokumentieren und im\n                          ausschließt; ähnliche Spannungen bei                aktuellen kanonischen Vertrag explizit\n                          WAN-RTT und proprietären                            auflösen; Invariante nicht stillschweigend\n                          Kernabhängigkeiten.                                 abschwächen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-006",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-006                  Alle 31 Produkt-/Proof-Gates enthalten              Gateziel, Prüfverfahren und konkrete\n                          dieselbe allgemeine pass_rule.                      Entscheidungskriterien zusammenführen;\n                                                                              pauschales „alles grün“ genügt nicht.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-007",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-007                  Q05/RS02 lässt die erste API offen; Q15             API-/Gate-Reihenfolge der jeweiligen\n                          setzt ein D3D12-Gate, das spätere Kit               Quelle zuordnen; keinen ursprünglichen\n                          D3D11 zuerst.                                       Nutzerbeschluss daraus ableiten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-008",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-008                  Früher Native-RTX-Bericht verlangt                  ERG-001: direkte Nutzerentscheidung und\n                          Stock-NVIDIA am Client; späterer                    jeweils erfülltes Treiberversprechen klären;\n                          Integrationsbericht benennt den Verzicht            getrennte Nachweise bewahren.\n                          ausdrücklich.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-009",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-009                  Performanceprofile sind vorhanden, aber             Zielworkloads, Auflösung, Bildqualität,\n                          kein bestätigtes universelles SLA.                  RTT, Bandbreite, Latenz-/Frametime-\n                                                                              Grenzen und Hardwarematrix festlegen,\n                                                                              bevor Leistung versprochen wird.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-010",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-010                  CUDA-Endumfang, Client-                             Als offene Produktentscheidungen\n                          Mindesthardware, kommerzielles Modell               erhalten; keine zusätzlichen Pflichten\n                          und verbindliche Endlizenz sind nicht               erfinden.\n                          abschließend belegt.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-011",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-011                  Der generische Archivname SpanGPU-                  Explizites v1.2.3-Archiv mit passender\n                          BuilderKit.zip enthält v1.2.2; seine                versionsbezogener Checksum als\n                          generische SHA-Datei passt nicht zu                 rekonstruierte Referenz verwenden;\n                          diesen Bytes.                                       Originale unverändert erhalten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-012",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-012                  Aktueller lokaler Builder-Bericht und               Zustände nur am exakten Material\n                          Linear-Audit betrachten unterschiedliche            vergleichen; Suchlücken offenhalten und\n                          Subjects; vollständige                              keine Vollständigkeit sämtlicher\n                          Originalchatabdeckung fehlt.                        archivierter Chats behaupten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-013",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-013                  Der Erhalt aller 396 Kit-IDs beweist keine          ERG-002 bis ERG-009 mit Quelle,\n                          vollständige Überführung sämtlicher                 Herkunftsklasse und bewusster\n                          Prompt-/Researchdetails.                            Entscheidung nachführen;\n                                                                              Forschungsfragen nicht automatisch zu\n                                                                              Supportpflichten machen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-014",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-014                 Ein früher Bericht nennt Kit v1.1.0;              Gemeldete Versionsnummer und Counts\n                         dessen ursprüngliches Archiv ist nicht            erhalten. Die erste docs-Baseline enthält\n                         gesichert.                                        bereits v1.2.3; kein zusätzlicher\n                                                                           Inhaltsvergleich für v1.1.0.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-015",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-015                 PHASE-001 verlangt GATE-000 als                   Baseline-Erstellung, Voraussetzungen und\n                         Voraussetzung und Ergebnis; Phase sagt            tatsächlichen Gate-Nachweis zeitlich und\n                         Hardware false, Gate Required.                    fachlich entflechten. Historischer\n                                                                           Planwiderspruch, kein Laufzeit-Verdict.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-016",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-016                 Der neue v0.2-Abnahmevorschlag war bei            In v0.3 korrigiert: optionale Erweiterungen\n                         unbekannten Protokollfeatures zu streng;          gemäß Aushandlung sicher\n                         OpenGL where feasible war verdichtet.             ignorieren/ablehnen; unbekannte\n                                                                           Pflichtsemantik ablehnen. Bedingte\n                                                                           OpenGL-Formulierung erhalten.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-017",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-017                 Vorhandene Betriebs-, Labor-, Cache-,             35 Bereichstexte präzisiert; alle 396\n                         Release- und Synchronisationsregeln               Originaleinträge und 35 Invarianten\n                         waren in der Lesefassung teilweise nicht          vollständig im Dokument erhalten. Keine\n                         erkennbar.                                        neuen Features zählen.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-018",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-018                 Frühe Research-Gates nannten stärkere             Minimalen API-Beweis, realen Workload,\n                         D3D12-/Anti-Cheat-Nachweise als                   Pilotdurchführung und tatsächliche\n                         manche spätere Gatebeschreibung.                  Anbieterakzeptanz getrennt\n                                                                           dokumentieren; DA-022/023.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    },
+    {
+      "id": "DOK-019",
+      "kind": "DOCUMENTARY_OBSERVATION",
+      "status": "OPEN_DOCUMENTARY_NOT_RUNTIME_VERDICT",
+      "source_text": "DOK-019                 Q01 nennt unter may require auch                  Bedingte Runner-Planungsoption sichtbar\n                         automatischen Rollback nach                       erhalten; daraus keine verlorene absolute\n                         fehlgeschlagenem Treiberdeploy; das Kit           MUST-Pflicht oder bereits funktionierende\n                         erhält Recovery und                               Automatik ableiten; DA-002.\n                         automatische/manuelle Wege.",
+      "source": "PDF v0.4; full page text retained",
+      "scope_effect": "No automatic obligation or acceptance; next-slice dependencies are explicit."
+    }
+  ],
+  "architecture_choice": {
+    "status": "OPEN_OWNER_DECISION",
+    "recommendation": "Own SpanGPU WDDM adapter with replaceable host backends; provisional only",
+    "alternatives": [
+      "Stock client vendor driver over exported device semantics",
+      "Own SpanGPU WDDM adapter with semantic resource/command transport",
+      "Manufacturer-cooperated remoting driver"
+    ],
+    "historical_decision_gap": "ERG-001 / DOK-008 remains open; ERG-009 retained"
+  },
+  "assessment": {
+    "definition": "PRESERVED",
+    "implementation": "NOT_VERIFIED_PER_ORIGINAL_ID",
+    "runtime_tests": "NOT_RUN_THIS_SLICE",
+    "independent_product_evidence": "NOT_ESTABLISHED",
+    "owner_acceptance": "NOT_ESTABLISHED",
+    "historical_q24": {
+      "commit": "199cb97099a72fc845ba42625c22d6020dc50452",
+      "tree": "d967b508cb6f1ddb005cd01f187301314f565248",
+      "scope": "Historical definition text only, not current bootstrap, CI or GPU evidence"
+    },
+    "additional_proof_routes": {
+      "PHASE-003": [
+        "UPSTREAM-002",
+        "UPSTREAM-004",
+        "UPSTREAM-012",
+        "BUILD-007"
+      ],
+      "PHASE-005": [
+        "WDDM-005",
+        "MEM-007"
+      ],
+      "PHASE-007": [
+        "VISION-007",
+        "OPS-008"
+      ],
+      "PHASE-008": [
+        "GPU-006",
+        "GFX-003",
+        "SEC-001",
+        "SEC-002"
+      ],
+      "PHASE-010": [
+        "VISION-007",
+        "VISION-008",
+        "DX-003",
+        "HOST-002",
+        "GPU-003",
+        "VRAM-007",
+        "SYNC-003"
+      ],
+      "PHASE-013": [
+        "VISION-007",
+        "DX-003",
+        "WDDM-011",
+        "PERF-013"
+      ],
+      "PHASE-016": [
+        "VISION-008",
+        "GPU-004"
+      ],
+      "PHASE-018": [
+        "WDDM-006",
+        "PROTO-005"
+      ],
+      "PHASE-019": [
+        "WAN-007",
+        "WAN-008",
+        "SYNC-003",
+        "TRANSPORT-009",
+        "PERF-005"
+      ],
+      "PHASE-026": [
+        "WDDM-007",
+        "WDDM-008",
+        "DX-009",
+        "RECOVERY-007"
+      ],
+      "PHASE-027": [
+        "PROTO-010",
+        "HOST-006",
+        "SYNC-012"
+      ],
+      "PHASE-028": [
+        "FUNC-008",
+        "WIN-002",
+        "WDDM-011"
+      ],
+      "PHASE-034": [
+        "GPU-001",
+        "MULTIGPU-008"
+      ],
+      "PHASE-036": [
+        "PROTO-006",
+        "MEM-009",
+        "HOST-011"
+      ],
+      "PHASE-039": [
+        "PERF-009",
+        "PERF-010",
+        "PERF-011",
+        "PERF-013"
+      ]
+    }
+  },
+  "next_slice": {
+    "id": "UP003-R1",
+    "title": "Source-complete Neptune host D3D11 resource/clear/completion/readback proof",
+    "kind": "BOUNDED_HOST_GPU_PARTIAL_PROOF_NOT_E2E",
+    "selection_reason": "The Windows adapter is the earliest absent hop but its implementation requires an explicit frontend choice. Exercise the only existing runtime candidate first to inform that choice without selecting it.",
+    "requirements": [
+      "GPU-003",
+      "GPU-004",
+      "GPU-006",
+      "HOST-002",
+      "VRAM-007",
+      "SYNC-003",
+      "SYNC-009",
+      "SYNC-011",
+      "MEM-002",
+      "MEM-007",
+      "PROTO-013",
+      "MEM-001"
+    ],
+    "preconditions": [
+      "Check current phase authorization or obtain an explicit bounded research mandate. PHASE-001 remains NOT_AUTHORIZED.",
+      "Reconcile UP003-FB-001 lifecycle and UP003-FB-002 missing source symlinks before admitting historical material",
+      "Real leased/owned Linux Vulkan graphics GPU, exact identity/driver/API/permissions verified; no software renderer",
+      "ABI-matched DXVK runtime admission, not header-only SDK or assumed UP-004 baseline",
+      "No implicit choice of Windows frontend or accepted phase/gate"
+    ],
+    "e2e_gaps": [
+      "Windows UMD/KMD/API path",
+      "local ABI/client service",
+      "authenticated WAN protocol and host isolation",
+      "Windows presentation",
+      "WAN resource authority, TDR and recovery"
+    ],
+    "acceptance": "NOT_GRANTED"
+  }
+}

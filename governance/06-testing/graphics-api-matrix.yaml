@@ -16,5 +16,5 @@ apis:
   target: v1.x
   gate: GATE-021
 - api: OpenGL
-  target: v1.x
+  target: v1.x where technically feasible (GL-001)
   gate: GATE-022
